@@ -1,0 +1,58 @@
+[
+  {
+    "jobId": "J-16001",
+    "lineNumber": "16",
+    "vehicleId": "T-199",
+    "stops": [
+      {
+        "stopId": "S001",
+        "name": "Suka",
+        "arrivalTime": null,
+        "departureTime": "2026-02-13T19:15:00",
+        "isTerminus": true,
+        "transfers": [],
+        "lat": 49.7307399,
+        "lng": 13.4062138
+      },
+      {
+        "stopId": "S002",
+        "name": "Pizdec",
+        "arrivalTime": "2026-02-13T19:16:00",
+        "departureTime": "2026-02-13T19:16:00",
+        "isTerminus": false,
+        "transfers": [
+          {
+            "jobId": "T-40055",
+            "lineNumber": "4",
+            "direction": "Bory → Doubravka",
+            "waitUntil": "2026-02-13T19:18:00",
+            "isGuaranteed": true,
+            "maxWaitMinutes": 2
+          }
+        ],
+        "lat": 49.7236073,
+        "lng": 13.4097716
+      },
+      {
+        "stopId": "S003",
+        "name": "Blyat",
+        "arrivalTime": "2026-02-13T19:17:00",
+        "departureTime": "2026-02-13T19:17:00",
+        "isTerminus": false,
+        "transfers": [],
+        "lat": 49.7289821,
+        "lng": 13.4090201
+      },
+      {
+        "stopId": "S004",
+        "name": "Ebat",
+        "arrivalTime": "2026-02-13T19:18:00",
+        "departureTime": null,
+        "isTerminus": true,
+        "transfers": [],
+        "lat": 49.7236073,
+        "lng": 13.4097716
+      }
+    ]
+  }
+]

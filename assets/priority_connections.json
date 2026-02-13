@@ -1,0 +1,57 @@
+[
+  {
+    "hubStopId": "S01",
+    "hubStopName": "Hlavní nádraží (Main Station)",
+    "feederLine": "4",
+    "feederDirection": "Bolevec → Hlavní nádraží",
+    "feederArrival": "06:10",
+    "connectingLine": "16",
+    "connectingDirection": "Bory → Slovany",
+    "connectingDeparture": "05:54",
+    "priority": 1
+  },
+  {
+    "hubStopId": "S01",
+    "hubStopName": "Hlavní nádraží (Main Station)",
+    "feederLine": "16",
+    "feederDirection": "Bory → Slovany",
+    "feederArrival": "05:52",
+    "connectingLine": "29",
+    "connectingDirection": "CAN → Doubravka",
+    "connectingDeparture": "07:27",
+    "priority": 2
+  },
+  {
+    "hubStopId": "S01",
+    "hubStopName": "Hlavní nádraží (Main Station)",
+    "feederLine": "29",
+    "feederDirection": "CAN → Doubravka",
+    "feederArrival": "07:25",
+    "connectingLine": "16",
+    "connectingDirection": "Bory → Slovany",
+    "connectingDeparture": "08:24",
+    "priority": 1
+  },
+  {
+    "hubStopId": "S02",
+    "hubStopName": "Náměstí Republiky",
+    "feederLine": "4",
+    "feederDirection": "Bolevec → Hlavní nádraží",
+    "feederArrival": "06:05",
+    "connectingLine": "16",
+    "connectingDirection": "Slovany → Bory",
+    "connectingDeparture": "06:41",
+    "priority": 2
+  },
+  {
+    "hubStopId": "S08",
+    "hubStopName": "Doubravka",
+    "feederLine": "29",
+    "feederDirection": "CAN → Doubravka",
+    "feederArrival": "07:50",
+    "connectingLine": "16",
+    "connectingDirection": "Bory → Slovany",
+    "connectingDeparture": "08:07",
+    "priority": 3
+  }
+]

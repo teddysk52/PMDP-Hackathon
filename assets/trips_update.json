@@ -1,0 +1,33 @@
+[
+  {
+    "jobId": "J-16001-U",
+    "lineNumber": "16",
+    "vehicleId": "T-199",
+    "stops": [
+      {
+        "stopId": "S001",
+        "name": "Vozovna Slovany",
+        "arrivalTime": null,
+        "departureTime": "2026-02-13T19:15:00",
+        "isTerminus": true,
+        "transfers": []
+      },
+      {
+        "stopId": "S003",
+        "name": "Klatovská třída",
+        "arrivalTime": "2026-02-13T19:20:00",
+        "departureTime": "2026-02-13T19:20:00",
+        "isTerminus": false,
+        "transfers": []
+      },
+      {
+        "stopId": "S004",
+        "name": "CAN",
+        "arrivalTime": "2026-02-13T19:25:00",
+        "departureTime": null,
+        "isTerminus": true,
+        "transfers": []
+      }
+    ]
+  }
+]

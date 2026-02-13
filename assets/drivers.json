@@ -1,0 +1,20 @@
+[
+  {
+    "id": "D1234",
+    "name": "Jan Novák",
+    "depot": "Depot Slovany",
+    "vehicleType": "trolleybus"
+  },
+  {
+    "id": "D5678",
+    "name": "Petr Dvořák",
+    "depot": "Depot Bory",
+    "vehicleType": "bus"
+  },
+  {
+    "id": "D9012",
+    "name": "Marie Černá",
+    "depot": "Depot Slovany",
+    "vehicleType": "tram"
+  }
+]

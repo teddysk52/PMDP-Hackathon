@@ -1,0 +1,4958 @@
+[
+  {
+    "OBJEKT": "Zastávka MHD a IDP",
+    "ID_ZAST": "2278",
+    "ID_PMDP_GP": "407-2",
+    "NAZEV": "Třemošná, ves",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD a IDP",
+    "ID_ZAST": "2277",
+    "ID_PMDP_GP": "407-1",
+    "NAZEV": "Třemošná, ves",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD a IDP",
+    "ID_ZAST": "2266",
+    "ID_PMDP_GP": "388-2",
+    "NAZEV": "Třemošná, Orlík",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD a IDP",
+    "ID_ZAST": "6104",
+    "ID_PMDP_GP": "388-1",
+    "NAZEV": "Třemošná, Orlík",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD a IDP",
+    "ID_ZAST": "2264",
+    "ID_PMDP_GP": "389-2",
+    "NAZEV": "Třemošná, sídliště",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD a IDP",
+    "ID_ZAST": "2263",
+    "ID_PMDP_GP": "389-1",
+    "NAZEV": "Třemošná, sídliště",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "883",
+    "ID_PMDP_GP": "166-1",
+    "NAZEV": "Orlík",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "882",
+    "ID_PMDP_GP": "166-2",
+    "NAZEV": "Orlík",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11141",
+    "ID_PMDP_GP": "333-1",
+    "NAZEV": "Třemošná, u pošty",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12012",
+    "ID_PMDP_GP": "333-2",
+    "NAZEV": "Třemošná, u pošty",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12026",
+    "ID_PMDP_GP": "451-1",
+    "NAZEV": "Třemošná, Pod Luhovou",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12027",
+    "ID_PMDP_GP": "451-2",
+    "NAZEV": "Třemošná, Pod Luhovou",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6026",
+    "ID_PMDP_GP": "368-1",
+    "NAZEV": "Zruč - Senec, V Koutě",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6038",
+    "ID_PMDP_GP": "372-2",
+    "NAZEV": "Zruč - Senec",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6035",
+    "ID_PMDP_GP": "371-1",
+    "NAZEV": "Zruč - Senec, rozc.",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "427",
+    "ID_PMDP_GP": "4-1",
+    "NAZEV": "Bolevec",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "884",
+    "ID_PMDP_GP": "4-4",
+    "NAZEV": "Bolevec",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "885",
+    "ID_PMDP_GP": "4-3",
+    "NAZEV": "Bolevec",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "428",
+    "ID_PMDP_GP": "4-2",
+    "NAZEV": "Bolevec",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6096",
+    "ID_PMDP_GP": "4-6",
+    "NAZEV": "Bolevec",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "1002",
+    "ID_PMDP_GP": "4-5",
+    "NAZEV": "Bolevec",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6036",
+    "ID_PMDP_GP": "371-2",
+    "NAZEV": "Zruč - Senec, rozc.",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6034",
+    "ID_PMDP_GP": "370-2",
+    "NAZEV": "Zruč - Senec, u Drudíků",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6033",
+    "ID_PMDP_GP": "370-1",
+    "NAZEV": "Zruč - Senec, u Drudíků",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6037",
+    "ID_PMDP_GP": "372-1",
+    "NAZEV": "Zruč - Senec",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6029",
+    "ID_PMDP_GP": "369-1",
+    "NAZEV": "Zruč - Senec, u pomníku",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6030",
+    "ID_PMDP_GP": "369-2",
+    "NAZEV": "Zruč - Senec, u pomníku",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6025",
+    "ID_PMDP_GP": "368-2",
+    "NAZEV": "Zruč - Senec, V Koutě",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11123",
+    "ID_PMDP_GP": "269-1",
+    "NAZEV": "Bušovice, Sedlecko",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11168",
+    "ID_PMDP_GP": "269-2",
+    "NAZEV": "Bušovice, Sedlecko",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "820",
+    "ID_PMDP_GP": "117-1",
+    "NAZEV": "Na Rozcestí",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "819",
+    "ID_PMDP_GP": "117-2",
+    "NAZEV": "Na Rozcestí",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "817",
+    "ID_PMDP_GP": "195-2",
+    "NAZEV": "U Továrničky",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "818",
+    "ID_PMDP_GP": "195-1",
+    "NAZEV": "U Továrničky",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "816",
+    "ID_PMDP_GP": "202-2",
+    "NAZEV": "Ejpovická",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "815",
+    "ID_PMDP_GP": "202-1",
+    "NAZEV": "Ejpovická",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "886",
+    "ID_PMDP_GP": "204-1",
+    "NAZEV": "Náměstí Karla Panušky",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "887",
+    "ID_PMDP_GP": "204-2",
+    "NAZEV": "Náměstí Karla Panušky",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "990",
+    "ID_PMDP_GP": "31-3",
+    "NAZEV": "Doubravka",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "454",
+    "ID_PMDP_GP": "31-1",
+    "NAZEV": "Doubravka",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "862",
+    "ID_PMDP_GP": "31-6",
+    "NAZEV": "Doubravka",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "456",
+    "ID_PMDP_GP": "50-1",
+    "NAZEV": "Habrmannovo nám.",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "989",
+    "ID_PMDP_GP": "31-4",
+    "NAZEV": "Doubravka",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "455",
+    "ID_PMDP_GP": "50-2",
+    "NAZEV": "Habrmannovo nám.",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6041",
+    "ID_PMDP_GP": "31-5",
+    "NAZEV": "Doubravka",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "888",
+    "ID_PMDP_GP": "205-2",
+    "NAZEV": "Svatojirská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "889",
+    "ID_PMDP_GP": "205-1",
+    "NAZEV": "Svatojirská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6058",
+    "ID_PMDP_GP": "203-1",
+    "NAZEV": "Rozcestí Újezd",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6057",
+    "ID_PMDP_GP": "203-4",
+    "NAZEV": "Rozcestí Újezd",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "890",
+    "ID_PMDP_GP": "17-2",
+    "NAZEV": "Bukovec",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "1000",
+    "ID_PMDP_GP": "17-1",
+    "NAZEV": "Bukovec",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "821",
+    "ID_PMDP_GP": "24-2",
+    "NAZEV": "Červený Hrádek",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "822",
+    "ID_PMDP_GP": "24-1",
+    "NAZEV": "Červený Hrádek",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "536",
+    "ID_PMDP_GP": "53-2",
+    "NAZEV": "Hřbitovní",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "537",
+    "ID_PMDP_GP": "53-1",
+    "NAZEV": "Hřbitovní",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "492",
+    "ID_PMDP_GP": "30-1",
+    "NAZEV": "Na Dlouhých",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "981",
+    "ID_PMDP_GP": "30-2",
+    "NAZEV": "Na Dlouhých",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "457",
+    "ID_PMDP_GP": "27-2",
+    "NAZEV": "Poliklinika Doubravka",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "494",
+    "ID_PMDP_GP": "71-2",
+    "NAZEV": "Ke Špitálskému lesu",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "493",
+    "ID_PMDP_GP": "71-1",
+    "NAZEV": "Ke Špitálskému lesu",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "724",
+    "ID_PMDP_GP": "27-3",
+    "NAZEV": "Poliklinika Doubravka",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "458",
+    "ID_PMDP_GP": "27-1",
+    "NAZEV": "Poliklinika Doubravka",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "495",
+    "ID_PMDP_GP": "114-2",
+    "NAZEV": "Ke Kukačce",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "496",
+    "ID_PMDP_GP": "114-1",
+    "NAZEV": "Ke Kukačce",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "459",
+    "ID_PMDP_GP": "198-2",
+    "NAZEV": "Opavská",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "538",
+    "ID_PMDP_GP": "130-2",
+    "NAZEV": "Pietas",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "539",
+    "ID_PMDP_GP": "130-1",
+    "NAZEV": "Pietas",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "460",
+    "ID_PMDP_GP": "198-1",
+    "NAZEV": "Opavská",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "726",
+    "ID_PMDP_GP": "55-2",
+    "NAZEV": "Husův park",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "725",
+    "ID_PMDP_GP": "55-1",
+    "NAZEV": "Husův park",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "549",
+    "ID_PMDP_GP": "260-3",
+    "NAZEV": "U Pietasu",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "550",
+    "ID_PMDP_GP": "260-1",
+    "NAZEV": "U Pietasu",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "984",
+    "ID_PMDP_GP": "260-2",
+    "NAZEV": "U Pietasu",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "534",
+    "ID_PMDP_GP": "206-1",
+    "NAZEV": "U Václava",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "595",
+    "ID_PMDP_GP": "207-2",
+    "NAZEV": "Ústřední hřbitov",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "535",
+    "ID_PMDP_GP": "207-1",
+    "NAZEV": "Ústřední hřbitov",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "894",
+    "ID_PMDP_GP": "57-2",
+    "NAZEV": "Chlumek",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "893",
+    "ID_PMDP_GP": "57-1",
+    "NAZEV": "Chlumek",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "896",
+    "ID_PMDP_GP": "128-2",
+    "NAZEV": "Papírna Bukovec",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "895",
+    "ID_PMDP_GP": "128-1",
+    "NAZEV": "Papírna Bukovec",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "375",
+    "ID_PMDP_GP": "180-1",
+    "NAZEV": "U Družby",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "374",
+    "ID_PMDP_GP": "180-2",
+    "NAZEV": "U Družby",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "872",
+    "ID_PMDP_GP": "180-3",
+    "NAZEV": "U Družby",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "435",
+    "ID_PMDP_GP": "112-2",
+    "NAZEV": "Mozartova",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "968",
+    "ID_PMDP_GP": "351-1",
+    "NAZEV": "Letkov",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "969",
+    "ID_PMDP_GP": "351-2",
+    "NAZEV": "Letkov",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11155",
+    "ID_PMDP_GP": "423-2",
+    "NAZEV": "Letkov, V Podlesí",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11154",
+    "ID_PMDP_GP": "423-1",
+    "NAZEV": "Letkov, V Podlesí",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "693",
+    "ID_PMDP_GP": "2-1",
+    "NAZEV": "Západočeská univerzita",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "694",
+    "ID_PMDP_GP": "2-2",
+    "NAZEV": "Západočeská univerzita",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "697",
+    "ID_PMDP_GP": "74-1",
+    "NAZEV": "U Darebáka",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "698",
+    "ID_PMDP_GP": "74-2",
+    "NAZEV": "U Darebáka",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11152",
+    "ID_PMDP_GP": "422-1",
+    "NAZEV": "Letkov, U Studánky",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11153",
+    "ID_PMDP_GP": "422-2",
+    "NAZEV": "Letkov, U Studánky",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11198",
+    "ID_PMDP_GP": "410-1",
+    "NAZEV": "Letkov, u zrcadla",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11199",
+    "ID_PMDP_GP": "410-2",
+    "NAZEV": "Letkov, u zrcadla",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "745",
+    "ID_PMDP_GP": "25-2",
+    "NAZEV": "Čisticí stanice",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "727",
+    "ID_PMDP_GP": "83-2",
+    "NAZEV": "Kovošrot",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "728",
+    "ID_PMDP_GP": "83-1",
+    "NAZEV": "Kovošrot",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "788",
+    "ID_PMDP_GP": "66-2",
+    "NAZEV": "Jatky",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "723",
+    "ID_PMDP_GP": "178-2",
+    "NAZEV": "U Astry",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "545",
+    "ID_PMDP_GP": "97-2",
+    "NAZEV": "Lobzy",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "546",
+    "ID_PMDP_GP": "97-1",
+    "NAZEV": "Lobzy",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "547",
+    "ID_PMDP_GP": "157-1",
+    "NAZEV": "Sokolská",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "548",
+    "ID_PMDP_GP": "157-2",
+    "NAZEV": "Sokolská",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "462",
+    "ID_PMDP_GP": "172-2",
+    "NAZEV": "Těšínská",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "461",
+    "ID_PMDP_GP": "172-1",
+    "NAZEV": "Těšínská",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "540",
+    "ID_PMDP_GP": "92-1",
+    "NAZEV": "Letná",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "541",
+    "ID_PMDP_GP": "92-2",
+    "NAZEV": "Letná",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "722",
+    "ID_PMDP_GP": "178-1",
+    "NAZEV": "U Astry",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "721",
+    "ID_PMDP_GP": "141-2",
+    "NAZEV": "Rolnické náměstí",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "720",
+    "ID_PMDP_GP": "141-1",
+    "NAZEV": "Rolnické náměstí",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "509",
+    "ID_PMDP_GP": "119-1",
+    "NAZEV": "Na Spojce",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "510",
+    "ID_PMDP_GP": "119-2",
+    "NAZEV": "Na Spojce",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "508",
+    "ID_PMDP_GP": "11-3",
+    "NAZEV": "Božkov",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "524",
+    "ID_PMDP_GP": "11-1",
+    "NAZEV": "Božkov",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "507",
+    "ID_PMDP_GP": "11-2",
+    "NAZEV": "Božkov",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6011",
+    "ID_PMDP_GP": "364-1",
+    "NAZEV": "K Bukové",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6012",
+    "ID_PMDP_GP": "364-2",
+    "NAZEV": "K Bukové",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "605",
+    "ID_PMDP_GP": "223-1",
+    "NAZEV": "Nádraží Bílá Hora",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "606",
+    "ID_PMDP_GP": "223-2",
+    "NAZEV": "Nádraží Bílá Hora",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "603",
+    "ID_PMDP_GP": "184-1",
+    "NAZEV": "U Kondrů",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "604",
+    "ID_PMDP_GP": "184-2",
+    "NAZEV": "U Kondrů",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "602",
+    "ID_PMDP_GP": "3-1",
+    "NAZEV": "Bílá Hora",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "601",
+    "ID_PMDP_GP": "3-2",
+    "NAZEV": "Bílá Hora",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6039",
+    "ID_PMDP_GP": "383-2",
+    "NAZEV": "Lesní závod",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "744",
+    "ID_PMDP_GP": "25-1",
+    "NAZEV": "Čisticí stanice",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "516",
+    "ID_PMDP_GP": "159-1",
+    "NAZEV": "Stadion Lokomotivy",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "515",
+    "ID_PMDP_GP": "159-2",
+    "NAZEV": "Stadion Lokomotivy",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "514",
+    "ID_PMDP_GP": "19-3",
+    "NAZEV": "Nádraží Slovany",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "719",
+    "ID_PMDP_GP": "19-1",
+    "NAZEV": "Nádraží Slovany",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "388",
+    "ID_PMDP_GP": "84-1",
+    "NAZEV": "Radnice Slovany",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "927",
+    "ID_PMDP_GP": "84-3",
+    "NAZEV": "Radnice Slovany",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "928",
+    "ID_PMDP_GP": "84-4",
+    "NAZEV": "Radnice Slovany",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "718",
+    "ID_PMDP_GP": "19-2",
+    "NAZEV": "Nádraží Slovany",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "389",
+    "ID_PMDP_GP": "84-2",
+    "NAZEV": "Radnice Slovany",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "513",
+    "ID_PMDP_GP": "19-4",
+    "NAZEV": "Nádraží Slovany",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "387",
+    "ID_PMDP_GP": "13-1",
+    "NAZEV": "Brojova",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6085",
+    "ID_PMDP_GP": "404-1",
+    "NAZEV": "Pošta Francouzská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6086",
+    "ID_PMDP_GP": "404-2",
+    "NAZEV": "Pošta Francouzská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "386",
+    "ID_PMDP_GP": "13-2",
+    "NAZEV": "Brojova",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "925",
+    "ID_PMDP_GP": "149-1",
+    "NAZEV": "Sladová",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "512",
+    "ID_PMDP_GP": "129-2",
+    "NAZEV": "Petřínská",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "511",
+    "ID_PMDP_GP": "129-1",
+    "NAZEV": "Petřínská",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "926",
+    "ID_PMDP_GP": "149-2",
+    "NAZEV": "Sladová",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "669",
+    "ID_PMDP_GP": "152-1",
+    "NAZEV": "Vozovna Slovany",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "670",
+    "ID_PMDP_GP": "152-2",
+    "NAZEV": "Vozovna Slovany",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "1004",
+    "ID_PMDP_GP": "264-2",
+    "NAZEV": "U Světovaru",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "668",
+    "ID_PMDP_GP": "164-4",
+    "NAZEV": "Světovar",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "384",
+    "ID_PMDP_GP": "164-2",
+    "NAZEV": "Světovar",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "385",
+    "ID_PMDP_GP": "164-1",
+    "NAZEV": "Světovar",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "667",
+    "ID_PMDP_GP": "164-3",
+    "NAZEV": "Světovar",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "666",
+    "ID_PMDP_GP": "161-2",
+    "NAZEV": "Pekárna",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "665",
+    "ID_PMDP_GP": "161-1",
+    "NAZEV": "Pekárna",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "664",
+    "ID_PMDP_GP": "64-1",
+    "NAZEV": "Jasmínová",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6050",
+    "ID_PMDP_GP": "64-2",
+    "NAZEV": "Jasmínová",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "776",
+    "ID_PMDP_GP": "26-1",
+    "NAZEV": "Hasičská stanice",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "775",
+    "ID_PMDP_GP": "26-2",
+    "NAZEV": "Hasičská stanice",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "764",
+    "ID_PMDP_GP": "77-1",
+    "NAZEV": "K Dráze",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "568",
+    "ID_PMDP_GP": "15-2",
+    "NAZEV": "Bručná",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "569",
+    "ID_PMDP_GP": "15-1",
+    "NAZEV": "Bručná",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6051",
+    "ID_PMDP_GP": "77-2",
+    "NAZEV": "K dráze",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "570",
+    "ID_PMDP_GP": "20-2",
+    "NAZEV": "Čechurov",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "571",
+    "ID_PMDP_GP": "20-3",
+    "NAZEV": "Čechurov",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "572",
+    "ID_PMDP_GP": "20-1",
+    "NAZEV": "Čechurov",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "899",
+    "ID_PMDP_GP": "182-2",
+    "NAZEV": "Mezi Ploty",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11162",
+    "ID_PMDP_GP": "367-2",
+    "NAZEV": "Barvínková",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "964",
+    "ID_PMDP_GP": "81-3",
+    "NAZEV": "Koterov",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "765",
+    "ID_PMDP_GP": "81-1",
+    "NAZEV": "Koterov",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "766",
+    "ID_PMDP_GP": "81-2",
+    "NAZEV": "Koterov",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "900",
+    "ID_PMDP_GP": "367-1",
+    "NAZEV": "Barvínková",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "573",
+    "ID_PMDP_GP": "45-2",
+    "NAZEV": "Fialková",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "574",
+    "ID_PMDP_GP": "45-1",
+    "NAZEV": "Fialková",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12024",
+    "ID_PMDP_GP": "456-1",
+    "NAZEV": "U Přivaděče",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "576",
+    "ID_PMDP_GP": "348-2",
+    "NAZEV": "Generála Lišky",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "575",
+    "ID_PMDP_GP": "348-1",
+    "NAZEV": "Generála Lišky",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6116",
+    "ID_PMDP_GP": "21-3",
+    "NAZEV": "Černice",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "582",
+    "ID_PMDP_GP": "21-1",
+    "NAZEV": "Černice",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "581",
+    "ID_PMDP_GP": "21-2",
+    "NAZEV": "Černice",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6067",
+    "ID_PMDP_GP": "386-1",
+    "NAZEV": "K Radyni",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6068",
+    "ID_PMDP_GP": "386-2",
+    "NAZEV": "K Radyni",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6043",
+    "ID_PMDP_GP": "385-1",
+    "NAZEV": "K Losiné",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6045",
+    "ID_PMDP_GP": "385-3",
+    "NAZEV": "K Losiné",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6044",
+    "ID_PMDP_GP": "385-2",
+    "NAZEV": "K Losiné",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "730",
+    "ID_PMDP_GP": "116-2",
+    "NAZEV": "Bolevecký rybník",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "729",
+    "ID_PMDP_GP": "116-1",
+    "NAZEV": "Bolevecký rybník",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "787",
+    "ID_PMDP_GP": "66-1",
+    "NAZEV": "Jatky",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "790",
+    "ID_PMDP_GP": "65-2",
+    "NAZEV": "Teplárna",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "789",
+    "ID_PMDP_GP": "65-1",
+    "NAZEV": "Teplárna",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "464",
+    "ID_PMDP_GP": "162-2",
+    "NAZEV": "Stavební stroje",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "463",
+    "ID_PMDP_GP": "162-1",
+    "NAZEV": "Stavební stroje",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "542",
+    "ID_PMDP_GP": "262-1",
+    "NAZEV": "Divadlo Alfa",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "543",
+    "ID_PMDP_GP": "262-2",
+    "NAZEV": "Divadlo Alfa",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "466",
+    "ID_PMDP_GP": "46-2",
+    "NAZEV": "Gambrinus",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "465",
+    "ID_PMDP_GP": "46-1",
+    "NAZEV": "Gambrinus",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11176",
+    "ID_PMDP_GP": "327-1",
+    "NAZEV": "Švihovská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "497",
+    "ID_PMDP_GP": "188-1",
+    "NAZEV": "Prazdroj",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "956",
+    "ID_PMDP_GP": "28-1",
+    "NAZEV": "Divadlo J. K. Tyla",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "957",
+    "ID_PMDP_GP": "28-2",
+    "NAZEV": "Divadlo J. K. Tyla",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "399",
+    "ID_PMDP_GP": "1-4",
+    "NAZEV": "Anglické nábřeží",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "400",
+    "ID_PMDP_GP": "1-3",
+    "NAZEV": "Anglické nábřeží",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "475",
+    "ID_PMDP_GP": "174-2",
+    "NAZEV": "Tylova",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11138",
+    "ID_PMDP_GP": "420-2",
+    "NAZEV": "Železniční poliklinika",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "733",
+    "ID_PMDP_GP": "70-1",
+    "NAZEV": "K Prokopávce",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "732",
+    "ID_PMDP_GP": "106-2",
+    "NAZEV": "Malý Bolevec",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "731",
+    "ID_PMDP_GP": "106-1",
+    "NAZEV": "Malý Bolevec",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6095",
+    "ID_PMDP_GP": "412-4",
+    "NAZEV": "Okounová",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6114",
+    "ID_PMDP_GP": "412-6",
+    "NAZEV": "Okounová",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "429",
+    "ID_PMDP_GP": "412-1",
+    "NAZEV": "Okounová",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "735",
+    "ID_PMDP_GP": "412-3",
+    "NAZEV": "Okounová",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "430",
+    "ID_PMDP_GP": "412-2",
+    "NAZEV": "Okounová",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD a IDP",
+    "ID_ZAST": "734",
+    "ID_PMDP_GP": "412-5",
+    "NAZEV": "Okounová",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "743",
+    "ID_PMDP_GP": "163-4",
+    "NAZEV": "Bolevecká náves",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "736",
+    "ID_PMDP_GP": "163-3",
+    "NAZEV": "Bolevecká náves",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "431",
+    "ID_PMDP_GP": "163-1",
+    "NAZEV": "Bolevecká náves",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "432",
+    "ID_PMDP_GP": "163-2",
+    "NAZEV": "Bolevecká náves",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "382",
+    "ID_PMDP_GP": "79-1",
+    "NAZEV": "Košutka",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "383",
+    "ID_PMDP_GP": "79-2",
+    "NAZEV": "Košutka",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "737",
+    "ID_PMDP_GP": "251-2",
+    "NAZEV": "Komenského",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6113",
+    "ID_PMDP_GP": "79-3",
+    "NAZEV": "Košutka",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "381",
+    "ID_PMDP_GP": "132-1",
+    "NAZEV": "Plzeňka",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "380",
+    "ID_PMDP_GP": "132-2",
+    "NAZEV": "Plzeňka",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "738",
+    "ID_PMDP_GP": "251-1",
+    "NAZEV": "Komenského",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "916",
+    "ID_PMDP_GP": "101-3",
+    "NAZEV": "Majakovského",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "433",
+    "ID_PMDP_GP": "101-1",
+    "NAZEV": "Majakovského",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "434",
+    "ID_PMDP_GP": "101-2",
+    "NAZEV": "Majakovského",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "917",
+    "ID_PMDP_GP": "101-4",
+    "NAZEV": "Majakovského",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "436",
+    "ID_PMDP_GP": "112-1",
+    "NAZEV": "Mozartova",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "394",
+    "ID_PMDP_GP": "150-1",
+    "NAZEV": "U Duhy",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "520",
+    "ID_PMDP_GP": "150-3",
+    "NAZEV": "U Duhy",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "519",
+    "ID_PMDP_GP": "150-4",
+    "NAZEV": "U Duhy",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "393",
+    "ID_PMDP_GP": "150-2",
+    "NAZEV": "U Duhy",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "445",
+    "ID_PMDP_GP": "93-2",
+    "NAZEV": "Liliová",
+    "TYP": "ZTA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "446",
+    "ID_PMDP_GP": "93-1",
+    "NAZEV": "Liliová",
+    "TYP": "ZTA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "450",
+    "ID_PMDP_GP": "126-2",
+    "NAZEV": "Olšová",
+    "TYP": "ZTA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "447",
+    "ID_PMDP_GP": "126-1",
+    "NAZEV": "Olšová",
+    "TYP": "ZTA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "983",
+    "ID_PMDP_GP": "151-3",
+    "NAZEV": "Petrohrad",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "518",
+    "ID_PMDP_GP": "151-2",
+    "NAZEV": "Petrohrad",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "517",
+    "ID_PMDP_GP": "151-1",
+    "NAZEV": "Petrohrad",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "391",
+    "ID_PMDP_GP": "49-1",
+    "NAZEV": "Bazén Slovany",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "392",
+    "ID_PMDP_GP": "49-2",
+    "NAZEV": "Bazén Slovany",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "449",
+    "ID_PMDP_GP": "219-1",
+    "NAZEV": "Vřesová",
+    "TYP": "ZTA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "448",
+    "ID_PMDP_GP": "219-2",
+    "NAZEV": "Vřesová",
+    "TYP": "ZTA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "866",
+    "ID_PMDP_GP": "246-2",
+    "NAZEV": "Lékařská fakulta",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "871",
+    "ID_PMDP_GP": "44-2",
+    "NAZEV": "Nemocnice Lochotín",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6059",
+    "ID_PMDP_GP": "44-1",
+    "NAZEV": "Nemocnice Lochotín",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "865",
+    "ID_PMDP_GP": "246-1",
+    "NAZEV": "Lékařská fakulta",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "608",
+    "ID_PMDP_GP": "280-1",
+    "NAZEV": "V Ráji",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "607",
+    "ID_PMDP_GP": "280-2",
+    "NAZEV": "V Ráji",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "369",
+    "ID_PMDP_GP": "134-1",
+    "NAZEV": "Pod Záhorskem",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6092",
+    "ID_PMDP_GP": "403-1",
+    "NAZEV": "Na Jánské",
+    "TYP": "ZZOO"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6091",
+    "ID_PMDP_GP": "403-2",
+    "NAZEV": "Na Jánské",
+    "TYP": "ZZOO"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "368",
+    "ID_PMDP_GP": "134-2",
+    "NAZEV": "Pod Záhorskem",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "609",
+    "ID_PMDP_GP": "279-1",
+    "NAZEV": "Zadní Roudná",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "610",
+    "ID_PMDP_GP": "279-2",
+    "NAZEV": "Zadní Roudná",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "747",
+    "ID_PMDP_GP": "227-1",
+    "NAZEV": "Zelenohorská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD a IDP",
+    "ID_ZAST": "564",
+    "ID_PMDP_GP": "193-2",
+    "NAZEV": "U Školky",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD a IDP",
+    "ID_ZAST": "565",
+    "ID_PMDP_GP": "193-1",
+    "NAZEV": "U Školky",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "946",
+    "ID_PMDP_GP": "320-2",
+    "NAZEV": "Chválenická",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "951",
+    "ID_PMDP_GP": "320-1",
+    "NAZEV": "Chválenická",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "672",
+    "ID_PMDP_GP": "249-2",
+    "NAZEV": "Slovany",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "671",
+    "ID_PMDP_GP": "249-1",
+    "NAZEV": "Slovany",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6048",
+    "ID_PMDP_GP": "249-3",
+    "NAZEV": "Slovany",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6049",
+    "ID_PMDP_GP": "249-9",
+    "NAZEV": "Slovany",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "563",
+    "ID_PMDP_GP": "249-5",
+    "NAZEV": "Slovany",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "451",
+    "ID_PMDP_GP": "249-8",
+    "NAZEV": "Slovany",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "351",
+    "ID_PMDP_GP": "249-7",
+    "NAZEV": "Slovany",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "746",
+    "ID_PMDP_GP": "249-4",
+    "NAZEV": "Slovany",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "562",
+    "ID_PMDP_GP": "249-10",
+    "NAZEV": "Slovany",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "717",
+    "ID_PMDP_GP": "35-2",
+    "NAZEV": "Poliklinika Slovany",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "716",
+    "ID_PMDP_GP": "35-1",
+    "NAZEV": "Poliklinika Slovany",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "390",
+    "ID_PMDP_GP": "122-2",
+    "NAZEV": "Nám. Generála Píky",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6088",
+    "ID_PMDP_GP": "122-1",
+    "NAZEV": "Nám. Generála Píky",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "748",
+    "ID_PMDP_GP": "227-2",
+    "NAZEV": "Zelenohorská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "567",
+    "ID_PMDP_GP": "183-1",
+    "NAZEV": "U Kasáren",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "566",
+    "ID_PMDP_GP": "183-2",
+    "NAZEV": "U Kasáren",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "761",
+    "ID_PMDP_GP": "314-2",
+    "NAZEV": "Konvalinková",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "955",
+    "ID_PMDP_GP": "179-2",
+    "NAZEV": "Na Rychtářce",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6062",
+    "ID_PMDP_GP": "1-1",
+    "NAZEV": "Anglické nábřeží",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6061",
+    "ID_PMDP_GP": "1-2",
+    "NAZEV": "Anglické nábřeží",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "470",
+    "ID_PMDP_GP": "237-2",
+    "NAZEV": "Pařížská",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "469",
+    "ID_PMDP_GP": "237-1",
+    "NAZEV": "Pařížská",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "397",
+    "ID_PMDP_GP": "362-3",
+    "NAZEV": "Hlavní nádraží",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "398",
+    "ID_PMDP_GP": "362-4",
+    "NAZEV": "Hlavní nádraží",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "953",
+    "ID_PMDP_GP": "188-2",
+    "NAZEV": "Prazdroj",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10119",
+    "ID_PMDP_GP": "362-1",
+    "NAZEV": "Hlavní nádraží",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "962",
+    "ID_PMDP_GP": "362-2",
+    "NAZEV": "Hlavní nádraží",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "521",
+    "ID_PMDP_GP": "274-1",
+    "NAZEV": "Mikulášská",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "522",
+    "ID_PMDP_GP": "274-2",
+    "NAZEV": "Mikulášská",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "396",
+    "ID_PMDP_GP": "109-3",
+    "NAZEV": "Mikulášské náměstí",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10044",
+    "ID_PMDP_GP": "109-1",
+    "NAZEV": "Mikulášské náměstí",
+    "TYP": "ZTA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "395",
+    "ID_PMDP_GP": "109-2",
+    "NAZEV": "Mikulášské náměstí",
+    "TYP": "ZTA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "443",
+    "ID_PMDP_GP": "67-1",
+    "NAZEV": "Jedlová",
+    "TYP": "ZTA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "444",
+    "ID_PMDP_GP": "67-2",
+    "NAZEV": "Jedlová",
+    "TYP": "ZTA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "560",
+    "ID_PMDP_GP": "104-2",
+    "NAZEV": "Vodárna",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "561",
+    "ID_PMDP_GP": "104-1",
+    "NAZEV": "Vodárna",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "749",
+    "ID_PMDP_GP": "52-1",
+    "NAZEV": "Hradiště",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "750",
+    "ID_PMDP_GP": "52-2",
+    "NAZEV": "Hradiště",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10042",
+    "ID_PMDP_GP": "54-2",
+    "NAZEV": "K Řečišti",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10043",
+    "ID_PMDP_GP": "54-1",
+    "NAZEV": "K Řečišti",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "755",
+    "ID_PMDP_GP": "281-2",
+    "NAZEV": "Radobyčice",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "756",
+    "ID_PMDP_GP": "281-1",
+    "NAZEV": "Radobyčice",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6053",
+    "ID_PMDP_GP": "384-1",
+    "NAZEV": "Radobyčická náves",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11194",
+    "ID_PMDP_GP": "384-2",
+    "NAZEV": "Radobyčická náves",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "759",
+    "ID_PMDP_GP": "222-1",
+    "NAZEV": "Rozcestí Podhájí",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "913",
+    "ID_PMDP_GP": "222-2",
+    "NAZEV": "Rozcestí Podhájí",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "757",
+    "ID_PMDP_GP": "140-2",
+    "NAZEV": "Podhájí",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "758",
+    "ID_PMDP_GP": "265-1",
+    "NAZEV": "Kruhová",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "940",
+    "ID_PMDP_GP": "133-1",
+    "NAZEV": "Nad Úhlavou",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "800",
+    "ID_PMDP_GP": "142-1",
+    "NAZEV": "Rondel",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "963",
+    "ID_PMDP_GP": "142-2",
+    "NAZEV": "Rondel",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "952",
+    "ID_PMDP_GP": "142-3",
+    "NAZEV": "Rondel",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6089",
+    "ID_PMDP_GP": "401-2",
+    "NAZEV": "Lochotínská",
+    "TYP": "ZZOO"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6090",
+    "ID_PMDP_GP": "401-1",
+    "NAZEV": "Lochotínská",
+    "TYP": "ZZOO"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "611",
+    "ID_PMDP_GP": "278-1",
+    "NAZEV": "Malická",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "612",
+    "ID_PMDP_GP": "278-2",
+    "NAZEV": "Malická",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "614",
+    "ID_PMDP_GP": "139-1",
+    "NAZEV": "Otýlie Beníškové",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "613",
+    "ID_PMDP_GP": "139-2",
+    "NAZEV": "Otýlie Beníškové",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "402",
+    "ID_PMDP_GP": "124-2",
+    "NAZEV": "Náměstí Republiky",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6108",
+    "ID_PMDP_GP": "124-6",
+    "NAZEV": "Náměstí Republiky",
+    "TYP": "ZZOO"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "615",
+    "ID_PMDP_GP": "124-3",
+    "NAZEV": "Náměstí Republiky",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6107",
+    "ID_PMDP_GP": "124-5",
+    "NAZEV": "Náměstí Republiky",
+    "TYP": "ZZOO"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "616",
+    "ID_PMDP_GP": "124-4",
+    "NAZEV": "Náměstí Republiky",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "401",
+    "ID_PMDP_GP": "124-1",
+    "NAZEV": "Náměstí Republiky",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "954",
+    "ID_PMDP_GP": "179-1",
+    "NAZEV": "Na Rychtářce",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "555",
+    "ID_PMDP_GP": "228-2",
+    "NAZEV": "Zimní stadion",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "556",
+    "ID_PMDP_GP": "228-1",
+    "NAZEV": "Zimní stadion",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "486",
+    "ID_PMDP_GP": "194-1",
+    "NAZEV": "U Teplárny",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "487",
+    "ID_PMDP_GP": "194-2",
+    "NAZEV": "U Teplárny",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "645",
+    "ID_PMDP_GP": "363-1",
+    "NAZEV": "Šimerova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "485",
+    "ID_PMDP_GP": "200-2",
+    "NAZEV": "Adelova",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "484",
+    "ID_PMDP_GP": "200-1",
+    "NAZEV": "Adelova",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "482",
+    "ID_PMDP_GP": "43-1",
+    "NAZEV": "Nemocnice Bory",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "483",
+    "ID_PMDP_GP": "43-2",
+    "NAZEV": "Nemocnice Bory",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "583",
+    "ID_PMDP_GP": "186-1",
+    "NAZEV": "U Plynárny",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "584",
+    "ID_PMDP_GP": "186-2",
+    "NAZEV": "U Plynárny",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "557",
+    "ID_PMDP_GP": "145-1",
+    "NAZEV": "Samaritská",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD a IDP",
+    "ID_ZAST": "558",
+    "ID_PMDP_GP": "33-2",
+    "NAZEV": "Doudlevce ETZ",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD a IDP",
+    "ID_ZAST": "559",
+    "ID_PMDP_GP": "33-1",
+    "NAZEV": "Doudlevce ETZ",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "646",
+    "ID_PMDP_GP": "363-2",
+    "NAZEV": "Šimerova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "590",
+    "ID_PMDP_GP": "231-1",
+    "NAZEV": "Gigant",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "591",
+    "ID_PMDP_GP": "231-2",
+    "NAZEV": "Gigant",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12003",
+    "ID_PMDP_GP": "491-1",
+    "NAZEV": "Kalendářní",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "970",
+    "ID_PMDP_GP": "175-3",
+    "NAZEV": "Tyršův most",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "592",
+    "ID_PMDP_GP": "137-2",
+    "NAZEV": "Průmyslová",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "585",
+    "ID_PMDP_GP": "137-1",
+    "NAZEV": "Průmyslová",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6102",
+    "ID_PMDP_GP": "378-2",
+    "NAZEV": "Mlýnské nábřeží",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6101",
+    "ID_PMDP_GP": "378-1",
+    "NAZEV": "Mlýnské nábřeží",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "588",
+    "ID_PMDP_GP": "175-1",
+    "NAZEV": "Tyršův most",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "586",
+    "ID_PMDP_GP": "32-2",
+    "NAZEV": "Révová",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10031",
+    "ID_PMDP_GP": "32-1",
+    "NAZEV": "Révová",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "589",
+    "ID_PMDP_GP": "175-2",
+    "NAZEV": "Tyršův most",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "751",
+    "ID_PMDP_GP": "173-1",
+    "NAZEV": "U Hřbitova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "752",
+    "ID_PMDP_GP": "173-2",
+    "NAZEV": "U Hřbitova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "753",
+    "ID_PMDP_GP": "171-1",
+    "NAZEV": "V Zahradách",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "754",
+    "ID_PMDP_GP": "171-2",
+    "NAZEV": "V Zahradách",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "948",
+    "ID_PMDP_GP": "48-2",
+    "NAZEV": "Goethova",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11196",
+    "ID_PMDP_GP": "48-3",
+    "NAZEV": "Goethova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11195",
+    "ID_PMDP_GP": "48-1",
+    "NAZEV": "Goethova",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "551",
+    "ID_PMDP_GP": "136-1",
+    "NAZEV": "Prokopova",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "554",
+    "ID_PMDP_GP": "196-2",
+    "NAZEV": "U Radbuzy",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "553",
+    "ID_PMDP_GP": "196-1",
+    "NAZEV": "U Radbuzy",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "471",
+    "ID_PMDP_GP": "111-2",
+    "NAZEV": "Mrakodrap",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "472",
+    "ID_PMDP_GP": "111-1",
+    "NAZEV": "Mrakodrap",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11170",
+    "ID_PMDP_GP": "428-2",
+    "NAZEV": "Radobyčická",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11169",
+    "ID_PMDP_GP": "428-1",
+    "NAZEV": "Radobyčická",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "403",
+    "ID_PMDP_GP": "155-1",
+    "NAZEV": "Hlavní pošta",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "915",
+    "ID_PMDP_GP": "144-1",
+    "NAZEV": "Sady Pětatřicátníků",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "367",
+    "ID_PMDP_GP": "144-3",
+    "NAZEV": "Sady Pětatřicátníků",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "914",
+    "ID_PMDP_GP": "144-2",
+    "NAZEV": "Sady Pětatřicátníků",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "366",
+    "ID_PMDP_GP": "144-4",
+    "NAZEV": "Sady Pětatřicátníků",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11137",
+    "ID_PMDP_GP": "350-1",
+    "NAZEV": "U Synagogy",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "405",
+    "ID_PMDP_GP": "220-1",
+    "NAZEV": "Palackého náměstí",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "362",
+    "ID_PMDP_GP": "107-2",
+    "NAZEV": "Masarykovo náměstí",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "404",
+    "ID_PMDP_GP": "220-2",
+    "NAZEV": "Palackého náměstí",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "363",
+    "ID_PMDP_GP": "107-1",
+    "NAZEV": "Masarykovo náměstí",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6106",
+    "ID_PMDP_GP": "257-1",
+    "NAZEV": "U Práce",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "365",
+    "ID_PMDP_GP": "257-3",
+    "NAZEV": "U Práce",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "473",
+    "ID_PMDP_GP": "257-2",
+    "NAZEV": "U Práce",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "364",
+    "ID_PMDP_GP": "257-4",
+    "NAZEV": "U Práce",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "377",
+    "ID_PMDP_GP": "156-1",
+    "NAZEV": "Sokolovská",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "376",
+    "ID_PMDP_GP": "156-2",
+    "NAZEV": "Sokolovská",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10052",
+    "ID_PMDP_GP": "347-1",
+    "NAZEV": "Skautská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10053",
+    "ID_PMDP_GP": "347-2",
+    "NAZEV": "Skautská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "874",
+    "ID_PMDP_GP": "156-3",
+    "NAZEV": "Sokolovská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "875",
+    "ID_PMDP_GP": "156-4",
+    "NAZEV": "Sokolovská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10050",
+    "ID_PMDP_GP": "338-1",
+    "NAZEV": "Tleskačova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10051",
+    "ID_PMDP_GP": "338-2",
+    "NAZEV": "Tleskačova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "873",
+    "ID_PMDP_GP": "180-4",
+    "NAZEV": "U Družby",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "877",
+    "ID_PMDP_GP": "255-3",
+    "NAZEV": "U Gery",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "878",
+    "ID_PMDP_GP": "255-4",
+    "NAZEV": "U Gery",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "868",
+    "ID_PMDP_GP": "181-1",
+    "NAZEV": "Úřad Lochotín",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "438",
+    "ID_PMDP_GP": "255-1",
+    "NAZEV": "U Gery",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "876",
+    "ID_PMDP_GP": "181-2",
+    "NAZEV": "Úřad Lochotín",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "437",
+    "ID_PMDP_GP": "255-2",
+    "NAZEV": "U Gery",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10048",
+    "ID_PMDP_GP": "346-1",
+    "NAZEV": "Nemocnice Privamed",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10049",
+    "ID_PMDP_GP": "346-2",
+    "NAZEV": "Nemocnice Privamed",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "794",
+    "ID_PMDP_GP": "12-2",
+    "NAZEV": "Brněnská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "795",
+    "ID_PMDP_GP": "12-1",
+    "NAZEV": "Brněnská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "372",
+    "ID_PMDP_GP": "197-1",
+    "NAZEV": "Boženy Němcové",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "373",
+    "ID_PMDP_GP": "197-2",
+    "NAZEV": "Boženy Němcové",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "796",
+    "ID_PMDP_GP": "16-2",
+    "NAZEV": "Amfiteátr",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "797",
+    "ID_PMDP_GP": "16-1",
+    "NAZEV": "Amfiteátr",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "798",
+    "ID_PMDP_GP": "115-2",
+    "NAZEV": "Lochotínský pavilón",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "370",
+    "ID_PMDP_GP": "245-2",
+    "NAZEV": "Zoologická zahrada",
+    "TYP": "ZTA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "371",
+    "ID_PMDP_GP": "245-1",
+    "NAZEV": "Zoologická zahrada",
+    "TYP": "ZTA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6093",
+    "ID_PMDP_GP": "409-2",
+    "NAZEV": "ZOO",
+    "TYP": "ZZOO"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6094",
+    "ID_PMDP_GP": "409-1",
+    "NAZEV": "ZOO",
+    "TYP": "ZZOO"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "867",
+    "ID_PMDP_GP": "69-2",
+    "NAZEV": "K Nemocnici",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "441",
+    "ID_PMDP_GP": "246-4",
+    "NAZEV": "Lékařská fakulta",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "442",
+    "ID_PMDP_GP": "246-3",
+    "NAZEV": "Lékařská fakulta",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "976",
+    "ID_PMDP_GP": "235-2",
+    "NAZEV": "CAN Husova",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "499",
+    "ID_PMDP_GP": "234-1",
+    "NAZEV": "CAN Tylova",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "500",
+    "ID_PMDP_GP": "234-2",
+    "NAZEV": "CAN Tylova",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "406",
+    "ID_PMDP_GP": "18-1",
+    "NAZEV": "CAN Skvrňanská",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "978",
+    "ID_PMDP_GP": "235-1",
+    "NAZEV": "CAN Husova",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "407",
+    "ID_PMDP_GP": "18-2",
+    "NAZEV": "CAN Skvrňanská",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "979",
+    "ID_PMDP_GP": "235-3",
+    "NAZEV": "CAN Husova",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "619",
+    "ID_PMDP_GP": "72-1",
+    "NAZEV": "Kalikova",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "618",
+    "ID_PMDP_GP": "72-2",
+    "NAZEV": "Kalikova",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "498",
+    "ID_PMDP_GP": "174-1",
+    "NAZEV": "Tylova",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10041",
+    "ID_PMDP_GP": "174-4",
+    "NAZEV": "Tylova",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "476",
+    "ID_PMDP_GP": "174-3",
+    "NAZEV": "Tylova",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11192",
+    "ID_PMDP_GP": "310-2",
+    "NAZEV": "Poliklinika Bory",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "644",
+    "ID_PMDP_GP": "310-1",
+    "NAZEV": "Poliklinika Bory",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "480",
+    "ID_PMDP_GP": "29-2",
+    "NAZEV": "Dobrovského",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "481",
+    "ID_PMDP_GP": "29-1",
+    "NAZEV": "Dobrovského",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "359",
+    "ID_PMDP_GP": "29-3",
+    "NAZEV": "Dobrovského",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "358",
+    "ID_PMDP_GP": "29-4",
+    "NAZEV": "Dobrovského",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "357",
+    "ID_PMDP_GP": "123-1",
+    "NAZEV": "Náměstí Míru",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "356",
+    "ID_PMDP_GP": "123-2",
+    "NAZEV": "Náměstí Míru",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "360",
+    "ID_PMDP_GP": "242-2",
+    "NAZEV": "Chodské náměstí",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "361",
+    "ID_PMDP_GP": "242-1",
+    "NAZEV": "Chodské náměstí",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11179",
+    "ID_PMDP_GP": "434-1",
+    "NAZEV": "Belánka",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "643",
+    "ID_PMDP_GP": "123-3",
+    "NAZEV": "Náměstí Míru",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "355",
+    "ID_PMDP_GP": "36-1",
+    "NAZEV": "Dvořákova",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "354",
+    "ID_PMDP_GP": "36-2",
+    "NAZEV": "Dvořákova",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "479",
+    "ID_PMDP_GP": "419-2",
+    "NAZEV": "Nám. Českých bratří",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "478",
+    "ID_PMDP_GP": "68-1",
+    "NAZEV": "Jižní Předměstí",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "676",
+    "ID_PMDP_GP": "68-4",
+    "NAZEV": "Jižní Předměstí",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "675",
+    "ID_PMDP_GP": "68-3",
+    "NAZEV": "Jižní Předměstí",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "477",
+    "ID_PMDP_GP": "68-2",
+    "NAZEV": "Jižní Předměstí",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "678",
+    "ID_PMDP_GP": "168-2",
+    "NAZEV": "Techmania",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "677",
+    "ID_PMDP_GP": "168-1",
+    "NAZEV": "Techmania",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11197",
+    "ID_PMDP_GP": "290-2",
+    "NAZEV": "Borský park",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11200",
+    "ID_PMDP_GP": "290-1",
+    "NAZEV": "Borský park",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "648",
+    "ID_PMDP_GP": "290-4",
+    "NAZEV": "Borský park",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "647",
+    "ID_PMDP_GP": "290-3",
+    "NAZEV": "Borský park",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12001",
+    "ID_PMDP_GP": "290-5",
+    "NAZEV": "Borský park",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12002",
+    "ID_PMDP_GP": "290-6",
+    "NAZEV": "Borský park",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "488",
+    "ID_PMDP_GP": "165-1",
+    "NAZEV": "U Luny",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "489",
+    "ID_PMDP_GP": "165-2",
+    "NAZEV": "U Luny",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "490",
+    "ID_PMDP_GP": "9-1",
+    "NAZEV": "Sídliště Bory",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "491",
+    "ID_PMDP_GP": "9-2",
+    "NAZEV": "Sídliště Bory",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12004",
+    "ID_PMDP_GP": "492-1",
+    "NAZEV": "Říjnová",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "620",
+    "ID_PMDP_GP": "59-1",
+    "NAZEV": "U Bouzků",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10114",
+    "ID_PMDP_GP": "59-2",
+    "NAZEV": "U Bouzků",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "783",
+    "ID_PMDP_GP": "177-2",
+    "NAZEV": "U Apolla",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "784",
+    "ID_PMDP_GP": "177-1",
+    "NAZEV": "U Apolla",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "413",
+    "ID_PMDP_GP": "102-2",
+    "NAZEV": "Malesická",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "412",
+    "ID_PMDP_GP": "102-1",
+    "NAZEV": "Malesická",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "912",
+    "ID_PMDP_GP": "102-4",
+    "NAZEV": "Malesická",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "410",
+    "ID_PMDP_GP": "88-2",
+    "NAZEV": "Přední Skvrňany",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "411",
+    "ID_PMDP_GP": "88-1",
+    "NAZEV": "Přední Skvrňany",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "503",
+    "ID_PMDP_GP": "261-1",
+    "NAZEV": "U Dráhy",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "504",
+    "ID_PMDP_GP": "261-2",
+    "NAZEV": "U Dráhy",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "680",
+    "ID_PMDP_GP": "169-1",
+    "NAZEV": "Škoda VIII. brána",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "502",
+    "ID_PMDP_GP": "167-4",
+    "NAZEV": "Škoda III. brána",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "501",
+    "ID_PMDP_GP": "167-3",
+    "NAZEV": "Škoda III. brána",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "409",
+    "ID_PMDP_GP": "167-1",
+    "NAZEV": "Škoda III. brána",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "408",
+    "ID_PMDP_GP": "167-2",
+    "NAZEV": "Škoda III. brána",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "679",
+    "ID_PMDP_GP": "169-2",
+    "NAZEV": "Škoda VIII. brána",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11172",
+    "ID_PMDP_GP": "429-1",
+    "NAZEV": "Cínová",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11173",
+    "ID_PMDP_GP": "429-2",
+    "NAZEV": "Cínová",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "681",
+    "ID_PMDP_GP": "98-1",
+    "NAZEV": "Karlov",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "958",
+    "ID_PMDP_GP": "98-2",
+    "NAZEV": "Karlov",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "863",
+    "ID_PMDP_GP": "322-1",
+    "NAZEV": "Daiho",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "715",
+    "ID_PMDP_GP": "7-1",
+    "NAZEV": "Vltava",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6122",
+    "ID_PMDP_GP": "7-2",
+    "NAZEV": "Vltava",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "690",
+    "ID_PMDP_GP": "273-1",
+    "NAZEV": "Staré letiště",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10105",
+    "ID_PMDP_GP": "214-1",
+    "NAZEV": "Morseova",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "641",
+    "ID_PMDP_GP": "311-2",
+    "NAZEV": "Čermákova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "642",
+    "ID_PMDP_GP": "311-1",
+    "NAZEV": "Čermákova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11185",
+    "ID_PMDP_GP": "437-2",
+    "NAZEV": "Technická",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "714",
+    "ID_PMDP_GP": "268-1",
+    "NAZEV": "U Letiště",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11189",
+    "ID_PMDP_GP": "312-2",
+    "NAZEV": "Univerzita",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11186",
+    "ID_PMDP_GP": "437-1",
+    "NAZEV": "Technická",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11207",
+    "ID_PMDP_GP": "312-3",
+    "NAZEV": "Univerzita",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11206",
+    "ID_PMDP_GP": "312-4",
+    "NAZEV": "Univerzita",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11188",
+    "ID_PMDP_GP": "312-1",
+    "NAZEV": "Univerzita",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "713",
+    "ID_PMDP_GP": "268-2",
+    "NAZEV": "U Letiště",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11205",
+    "ID_PMDP_GP": "275-7",
+    "NAZEV": "Bory",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11204",
+    "ID_PMDP_GP": "275-5",
+    "NAZEV": "Bory",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11187",
+    "ID_PMDP_GP": "275-3",
+    "NAZEV": "Bory",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "353",
+    "ID_PMDP_GP": "275-1",
+    "NAZEV": "Bory",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11203",
+    "ID_PMDP_GP": "275-4",
+    "NAZEV": "Bory",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "352",
+    "ID_PMDP_GP": "275-2",
+    "NAZEV": "Bory",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11190",
+    "ID_PMDP_GP": "275-8",
+    "NAZEV": "Bory",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11191",
+    "ID_PMDP_GP": "275-6",
+    "NAZEV": "Bory",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "691",
+    "ID_PMDP_GP": "47-1",
+    "NAZEV": "Plochá dráha",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "692",
+    "ID_PMDP_GP": "47-2",
+    "NAZEV": "Plochá dráha",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "767",
+    "ID_PMDP_GP": "185-2",
+    "NAZEV": "Starý Plzenec, U Mlýna",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "577",
+    "ID_PMDP_GP": "22-1",
+    "NAZEV": "K Plzenci",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "578",
+    "ID_PMDP_GP": "22-2",
+    "NAZEV": "K Plzenci",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10029",
+    "ID_PMDP_GP": "213-2",
+    "NAZEV": "Pampelišková",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "947",
+    "ID_PMDP_GP": "357-1",
+    "NAZEV": "NC Černice",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "906",
+    "ID_PMDP_GP": "357-2",
+    "NAZEV": "NC Černice",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10030",
+    "ID_PMDP_GP": "213-1",
+    "NAZEV": "Pampelišková",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "580",
+    "ID_PMDP_GP": "23-2",
+    "NAZEV": "U Staré Kovárny",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "579",
+    "ID_PMDP_GP": "23-1",
+    "NAZEV": "U Staré Kovárny",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "768",
+    "ID_PMDP_GP": "185-1",
+    "NAZEV": "Starý Plzenec, U Mlýna",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "960",
+    "ID_PMDP_GP": "358-2",
+    "NAZEV": "Starý Plzenec, Bezručova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "961",
+    "ID_PMDP_GP": "358-1",
+    "NAZEV": "Starý Plzenec, Bezručova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "769",
+    "ID_PMDP_GP": "105-2",
+    "NAZEV": "Starý Plzenec, Malá strana",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "770",
+    "ID_PMDP_GP": "105-1",
+    "NAZEV": "Starý Plzenec, Malá strana",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "771",
+    "ID_PMDP_GP": "324-2",
+    "NAZEV": "Starý Plzenec, náměstí",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6069",
+    "ID_PMDP_GP": "393-1",
+    "NAZEV": "Starý Plzenec",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6074",
+    "ID_PMDP_GP": "396-1",
+    "NAZEV": "Starý Plzenec, zdrav. stř.",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD a IDP",
+    "ID_ZAST": "772",
+    "ID_PMDP_GP": "160-1",
+    "NAZEV": "Starý Plzenec, nádraží",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11182",
+    "ID_PMDP_GP": "381-1",
+    "NAZEV": "Starý Plzenec, u školy",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6075",
+    "ID_PMDP_GP": "392-2",
+    "NAZEV": "Starý Plzenec, Nad tratí",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6117",
+    "ID_PMDP_GP": "392-1",
+    "NAZEV": "Starý Plzenec, Nad tratí",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6071",
+    "ID_PMDP_GP": "395-2",
+    "NAZEV": "Starý Plzenec, Sedlec",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6072",
+    "ID_PMDP_GP": "395-1",
+    "NAZEV": "Starý Plzenec, Sedlec",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD a IDP",
+    "ID_ZAST": "773",
+    "ID_PMDP_GP": "319-2",
+    "NAZEV": "Starý Plzenec, Vilová čtvrť",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD a IDP",
+    "ID_ZAST": "774",
+    "ID_PMDP_GP": "319-1",
+    "NAZEV": "Starý Plzenec, Vilová čtvrť",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6073",
+    "ID_PMDP_GP": "394-2",
+    "NAZEV": "Starý Plzenec, Sedlec, Školní",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6070",
+    "ID_PMDP_GP": "394-1",
+    "NAZEV": "Starý Plzenec, Sedlec, Školní",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "852",
+    "ID_PMDP_GP": "286-1",
+    "NAZEV": "Vejprnice, Náves",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "850",
+    "ID_PMDP_GP": "215-1",
+    "NAZEV": "Vejprnice, Pod Farou",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "853",
+    "ID_PMDP_GP": "283-1",
+    "NAZEV": "Vejprnice, bytovky",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6022",
+    "ID_PMDP_GP": "377-2",
+    "NAZEV": "Město Touškov",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11165",
+    "ID_PMDP_GP": "377-1",
+    "NAZEV": "Město Touškov",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6019",
+    "ID_PMDP_GP": "375-2",
+    "NAZEV": "Kozolupy, u Jána",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6023",
+    "ID_PMDP_GP": "375-1",
+    "NAZEV": "Kozolupy, u Jána",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6020",
+    "ID_PMDP_GP": "376-2",
+    "NAZEV": "Kozolupy I.",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6021",
+    "ID_PMDP_GP": "376-1",
+    "NAZEV": "Kozolupy I.",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6024",
+    "ID_PMDP_GP": "373-1",
+    "NAZEV": "Vochov, rozc.",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6016",
+    "ID_PMDP_GP": "374-2",
+    "NAZEV": "Vochov",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12013",
+    "ID_PMDP_GP": "441-1",
+    "NAZEV": "Dolní Vlkýš",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12014",
+    "ID_PMDP_GP": "441-2",
+    "NAZEV": "Dolní Vlkýš",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11124",
+    "ID_PMDP_GP": "298-1",
+    "NAZEV": "Líně, Sulkov",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11125",
+    "ID_PMDP_GP": "298-2",
+    "NAZEV": "Líně, Sulkov",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11126",
+    "ID_PMDP_GP": "299-1",
+    "NAZEV": "Líně",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11127",
+    "ID_PMDP_GP": "299-2",
+    "NAZEV": "Líně",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11128",
+    "ID_PMDP_GP": "304-1",
+    "NAZEV": "Zbůch",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11129",
+    "ID_PMDP_GP": "304-2",
+    "NAZEV": "Zbůch",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11130",
+    "ID_PMDP_GP": "305-1",
+    "NAZEV": "Zbůch, Starý důl rozc.",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12011",
+    "ID_PMDP_GP": "305-2",
+    "NAZEV": "Zbůch, Starý důl rozc.",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "966",
+    "ID_PMDP_GP": "361-2",
+    "NAZEV": "Nová Ves",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "967",
+    "ID_PMDP_GP": "361-1",
+    "NAZEV": "Nová Ves",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11174",
+    "ID_PMDP_GP": "289-1",
+    "NAZEV": "Nová Ves, u lesa",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11175",
+    "ID_PMDP_GP": "289-2",
+    "NAZEV": "Nová Ves, u lesa",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11131",
+    "ID_PMDP_GP": "306-1",
+    "NAZEV": "Chotěšov, žel. st.",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11132",
+    "ID_PMDP_GP": "306-2",
+    "NAZEV": "Chotěšov, žel. st.",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11140",
+    "ID_PMDP_GP": "343-2",
+    "NAZEV": "Stod",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11135",
+    "ID_PMDP_GP": "309-1",
+    "NAZEV": "Chotěšov, u kláštera",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11139",
+    "ID_PMDP_GP": "343-1",
+    "NAZEV": "Stod",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "786",
+    "ID_PMDP_GP": "307-2",
+    "NAZEV": "Malesice",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "785",
+    "ID_PMDP_GP": "307-1",
+    "NAZEV": "Malesice",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10046",
+    "ID_PMDP_GP": "95-1",
+    "NAZEV": "Hokejová hala",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10047",
+    "ID_PMDP_GP": "95-2",
+    "NAZEV": "Hokejová hala",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12006",
+    "ID_PMDP_GP": "399-2",
+    "NAZEV": "Krašovská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12007",
+    "ID_PMDP_GP": "399-1",
+    "NAZEV": "Krašovská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "740",
+    "ID_PMDP_GP": "121-1",
+    "NAZEV": "Žlutická",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "741",
+    "ID_PMDP_GP": "121-2",
+    "NAZEV": "Žlutická",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD a IDP",
+    "ID_ZAST": "739",
+    "ID_PMDP_GP": "146-3",
+    "NAZEV": "Severka",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6081",
+    "ID_PMDP_GP": "400-2",
+    "NAZEV": "NC Úněšovská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6080",
+    "ID_PMDP_GP": "400-1",
+    "NAZEV": "NC Úněšovská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10",
+    "ID_PMDP_GP": "80-2",
+    "NAZEV": "Sídliště Košutka",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "348",
+    "ID_PMDP_GP": "80-4",
+    "NAZEV": "Sídliště Košutka",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "950",
+    "ID_PMDP_GP": "80-3",
+    "NAZEV": "Sídliště Košutka",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "949",
+    "ID_PMDP_GP": "80-1",
+    "NAZEV": "Sídliště Košutka",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD a IDP",
+    "ID_ZAST": "918",
+    "ID_PMDP_GP": "146-4",
+    "NAZEV": "Severka",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "378",
+    "ID_PMDP_GP": "146-2",
+    "NAZEV": "Severka",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "379",
+    "ID_PMDP_GP": "146-1",
+    "NAZEV": "Severka",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "742",
+    "ID_PMDP_GP": "146-5",
+    "NAZEV": "Severka",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12023",
+    "ID_PMDP_GP": "146-6",
+    "NAZEV": "Severka",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10113",
+    "ID_PMDP_GP": "239-1",
+    "NAZEV": "Pod Kyjovem",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12028",
+    "ID_PMDP_GP": "239-2",
+    "NAZEV": "Pod Kyjovem",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11163",
+    "ID_PMDP_GP": "276-2",
+    "NAZEV": "Radčice",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "626",
+    "ID_PMDP_GP": "276-3",
+    "NAZEV": "Radčice",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "627",
+    "ID_PMDP_GP": "276-1",
+    "NAZEV": "Radčice",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "624",
+    "ID_PMDP_GP": "293-1",
+    "NAZEV": "Náves Radčice",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "625",
+    "ID_PMDP_GP": "293-2",
+    "NAZEV": "Náves Radčice",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "781",
+    "ID_PMDP_GP": "191-2",
+    "NAZEV": "Pošta logistika",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "782",
+    "ID_PMDP_GP": "191-1",
+    "NAZEV": "Pošta logistika",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "623",
+    "ID_PMDP_GP": "277-2",
+    "NAZEV": "Pod Zámečkem",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "622",
+    "ID_PMDP_GP": "277-1",
+    "NAZEV": "Pod Zámečkem",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "631",
+    "ID_PMDP_GP": "85-1",
+    "NAZEV": "Křimice",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "630",
+    "ID_PMDP_GP": "85-2",
+    "NAZEV": "Křimice",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "777",
+    "ID_PMDP_GP": "86-1",
+    "NAZEV": "Chebská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "778",
+    "ID_PMDP_GP": "86-2",
+    "NAZEV": "Chebská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "628",
+    "ID_PMDP_GP": "87-2",
+    "NAZEV": "Zámecké náměstí",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "629",
+    "ID_PMDP_GP": "87-1",
+    "NAZEV": "Zámecké náměstí",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "779",
+    "ID_PMDP_GP": "143-2",
+    "NAZEV": "K Rozvodně",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12021",
+    "ID_PMDP_GP": "440-2",
+    "NAZEV": "Ke Kovářce",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12020",
+    "ID_PMDP_GP": "440-1",
+    "NAZEV": "Ke Kovářce",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "780",
+    "ID_PMDP_GP": "143-1",
+    "NAZEV": "K Rozvodně",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "793",
+    "ID_PMDP_GP": "344-2",
+    "NAZEV": "Hodonínská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "908",
+    "ID_PMDP_GP": "345-1",
+    "NAZEV": "Slupská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "907",
+    "ID_PMDP_GP": "345-2",
+    "NAZEV": "Slupská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "792",
+    "ID_PMDP_GP": "344-1",
+    "NAZEV": "Hodonínská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "909",
+    "ID_PMDP_GP": "218-1",
+    "NAZEV": "Vinice",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "980",
+    "ID_PMDP_GP": "218-2",
+    "NAZEV": "Vinice",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6119",
+    "ID_PMDP_GP": "397-2",
+    "NAZEV": "Sulislavská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6118",
+    "ID_PMDP_GP": "397-1",
+    "NAZEV": "Sulislavská",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "911",
+    "ID_PMDP_GP": "102-3",
+    "NAZEV": "Malesická",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "415",
+    "ID_PMDP_GP": "153-2",
+    "NAZEV": "Slovanské údolí",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "414",
+    "ID_PMDP_GP": "153-1",
+    "NAZEV": "Slovanské údolí",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "417",
+    "ID_PMDP_GP": "63-2",
+    "NAZEV": "Školy Vejprnická",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "416",
+    "ID_PMDP_GP": "63-1",
+    "NAZEV": "Školy Vejprnická",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "857",
+    "ID_PMDP_GP": "63-3",
+    "NAZEV": "Školy Vejprnická",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "858",
+    "ID_PMDP_GP": "63-4",
+    "NAZEV": "Školy Vejprnická",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10103",
+    "ID_PMDP_GP": "217-1",
+    "NAZEV": "Zadní Skvrňany",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10104",
+    "ID_PMDP_GP": "217-2",
+    "NAZEV": "Zadní Skvrňany",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "418",
+    "ID_PMDP_GP": "199-1",
+    "NAZEV": "Karla Steinera",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "924",
+    "ID_PMDP_GP": "267-1",
+    "NAZEV": "Lábkova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "419",
+    "ID_PMDP_GP": "199-2",
+    "NAZEV": "Karla Steinera",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "904",
+    "ID_PMDP_GP": "240-1",
+    "NAZEV": "Macháčkova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "422",
+    "ID_PMDP_GP": "201-2",
+    "NAZEV": "Terezie Brzkové",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "424",
+    "ID_PMDP_GP": "147-1",
+    "NAZEV": "Skvrňany",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "425",
+    "ID_PMDP_GP": "147-2",
+    "NAZEV": "Skvrňany",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "423",
+    "ID_PMDP_GP": "201-1",
+    "NAZEV": "Terezie Brzkové",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10118",
+    "ID_PMDP_GP": "267-2",
+    "NAZEV": "Lábkova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "421",
+    "ID_PMDP_GP": "240-3",
+    "NAZEV": "Macháčkova",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "420",
+    "ID_PMDP_GP": "240-4",
+    "NAZEV": "Macháčkova",
+    "TYP": "ZT"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "905",
+    "ID_PMDP_GP": "240-2",
+    "NAZEV": "Macháčkova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11181",
+    "ID_PMDP_GP": "391-2",
+    "NAZEV": "Waltrova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11180",
+    "ID_PMDP_GP": "391-1",
+    "NAZEV": "Waltrova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "523",
+    "ID_PMDP_GP": "148-1",
+    "NAZEV": "Nádraží Skvrňany",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "506",
+    "ID_PMDP_GP": "148-2",
+    "NAZEV": "Nádraží Skvrňany",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "525",
+    "ID_PMDP_GP": "226-2",
+    "NAZEV": "Panelárna",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "526",
+    "ID_PMDP_GP": "226-1",
+    "NAZEV": "Panelárna",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12032",
+    "ID_PMDP_GP": "445-2",
+    "NAZEV": "Prostřední",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12031",
+    "ID_PMDP_GP": "445-1",
+    "NAZEV": "Prostřední",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "531",
+    "ID_PMDP_GP": "125-1",
+    "NAZEV": "Nová Hospoda",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12029",
+    "ID_PMDP_GP": "125-3",
+    "NAZEV": "Nová Hospoda",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "593",
+    "ID_PMDP_GP": "125-2",
+    "NAZEV": "Nová Hospoda",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12030",
+    "ID_PMDP_GP": "125-4",
+    "NAZEV": "Nová Hospoda",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12037",
+    "ID_PMDP_GP": "446-1",
+    "NAZEV": "Nová Hospoda rondel",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10116",
+    "ID_PMDP_GP": "232-2",
+    "NAZEV": "Regensburská rondel",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "10115",
+    "ID_PMDP_GP": "232-1",
+    "NAZEV": "Regensburská rondel",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD a IDP",
+    "ID_ZAST": "902",
+    "ID_PMDP_GP": "318-1",
+    "NAZEV": "Domažlická rondel",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD a IDP",
+    "ID_ZAST": "903",
+    "ID_PMDP_GP": "318-2",
+    "NAZEV": "Domažlická rondel",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "634",
+    "ID_PMDP_GP": "329-1",
+    "NAZEV": "Folmavská rondel",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "633",
+    "ID_PMDP_GP": "329-2",
+    "NAZEV": "Folmavská rondel",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "530",
+    "ID_PMDP_GP": "225-1",
+    "NAZEV": "Hřbitov Zátiší",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "529",
+    "ID_PMDP_GP": "225-2",
+    "NAZEV": "Hřbitov Zátiší",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "528",
+    "ID_PMDP_GP": "224-1",
+    "NAZEV": "Zátiší",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "527",
+    "ID_PMDP_GP": "224-2",
+    "NAZEV": "Zátiší",
+    "TYP": "ZE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6064",
+    "ID_PMDP_GP": "99935-",
+    "NAZEV": "Zátiší, manipulační",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "975",
+    "ID_PMDP_GP": "224-3",
+    "NAZEV": "Zátiší",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "636",
+    "ID_PMDP_GP": "323-3",
+    "NAZEV": "U Nové Hospody",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6046",
+    "ID_PMDP_GP": "406-1",
+    "NAZEV": "Obchodní rondel",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6047",
+    "ID_PMDP_GP": "406-2",
+    "NAZEV": "Obchodní rondel",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "684",
+    "ID_PMDP_GP": "323-1",
+    "NAZEV": "U Nové Hospody",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "635",
+    "ID_PMDP_GP": "323-2",
+    "NAZEV": "U Nové Hospody",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6121",
+    "ID_PMDP_GP": "405-1",
+    "NAZEV": "Obchodní",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6120",
+    "ID_PMDP_GP": "405-2",
+    "NAZEV": "Obchodní",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "685",
+    "ID_PMDP_GP": "330-1",
+    "NAZEV": "Borská pole",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "686",
+    "ID_PMDP_GP": "330-2",
+    "NAZEV": "Borská pole",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12017",
+    "ID_PMDP_GP": "382-1",
+    "NAZEV": "Špačková",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "701",
+    "ID_PMDP_GP": "209-2",
+    "NAZEV": "Nádraží Valcha",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "702",
+    "ID_PMDP_GP": "209-1",
+    "NAZEV": "Nádraží Valcha",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "707",
+    "ID_PMDP_GP": "208-1",
+    "NAZEV": "Valcha",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "705",
+    "ID_PMDP_GP": "210-1",
+    "NAZEV": "Severní",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "706",
+    "ID_PMDP_GP": "210-2",
+    "NAZEV": "Severní",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "712",
+    "ID_PMDP_GP": "337-2",
+    "NAZEV": "Lašitov",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "704",
+    "ID_PMDP_GP": "211-2",
+    "NAZEV": "U Prodejny",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "703",
+    "ID_PMDP_GP": "211-1",
+    "NAZEV": "U Prodejny",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "709",
+    "ID_PMDP_GP": "335-2",
+    "NAZEV": "Pod Dubovkou",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "708",
+    "ID_PMDP_GP": "335-1",
+    "NAZEV": "Pod Dubovkou",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "711",
+    "ID_PMDP_GP": "336-2",
+    "NAZEV": "Náves Lhota",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "6065",
+    "ID_PMDP_GP": "336-1",
+    "NAZEV": "Náves Lhota",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12018",
+    "ID_PMDP_GP": "443-1",
+    "NAZEV": "Lhota",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12019",
+    "ID_PMDP_GP": "443-2",
+    "NAZEV": "Lhota",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "638",
+    "ID_PMDP_GP": "270-1",
+    "NAZEV": "U Panasoniku",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "637",
+    "ID_PMDP_GP": "270-2",
+    "NAZEV": "U Panasoniku",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "687",
+    "ID_PMDP_GP": "127-2",
+    "NAZEV": "Panasonic",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "688",
+    "ID_PMDP_GP": "127-1",
+    "NAZEV": "Panasonic",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "639",
+    "ID_PMDP_GP": "138-2",
+    "NAZEV": "NC Borská pole",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "640",
+    "ID_PMDP_GP": "138-1",
+    "NAZEV": "NC Borská pole",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "682",
+    "ID_PMDP_GP": "75-1",
+    "NAZEV": "Ke Karlovu",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "683",
+    "ID_PMDP_GP": "75-2",
+    "NAZEV": "Ke Karlovu",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11150",
+    "ID_PMDP_GP": "303-1",
+    "NAZEV": "Goldscheiderova",
+    "TYP": "ZAE"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "11193",
+    "ID_PMDP_GP": "303-2",
+    "NAZEV": "Goldscheiderova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "700",
+    "ID_PMDP_GP": "56-2",
+    "NAZEV": "Chaty",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "699",
+    "ID_PMDP_GP": "56-1",
+    "NAZEV": "Chaty",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "650",
+    "ID_PMDP_GP": "10-2",
+    "NAZEV": "Věznice Bory",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "649",
+    "ID_PMDP_GP": "10-1",
+    "NAZEV": "Věznice Bory",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "651",
+    "ID_PMDP_GP": "189-1",
+    "NAZEV": "U Přehrady",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "652",
+    "ID_PMDP_GP": "189-2",
+    "NAZEV": "U Přehrady",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "653",
+    "ID_PMDP_GP": "176-2",
+    "NAZEV": "Tyršův sad",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "654",
+    "ID_PMDP_GP": "176-1",
+    "NAZEV": "Tyršův sad",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12005",
+    "ID_PMDP_GP": "493-1",
+    "NAZEV": "Na Rozhraní",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "655",
+    "ID_PMDP_GP": "216-1",
+    "NAZEV": "Višňovka",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "656",
+    "ID_PMDP_GP": "216-2",
+    "NAZEV": "Višňovka",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12035",
+    "ID_PMDP_GP": "455-1",
+    "NAZEV": "Sídliště Litice",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12036",
+    "ID_PMDP_GP": "455-2",
+    "NAZEV": "Sídliště Litice",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "659",
+    "ID_PMDP_GP": "316-2",
+    "NAZEV": "Náves Litice",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "657",
+    "ID_PMDP_GP": "94-1",
+    "NAZEV": "Přeučilova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "658",
+    "ID_PMDP_GP": "94-2",
+    "NAZEV": "Přeučilova",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12034",
+    "ID_PMDP_GP": "454-1",
+    "NAZEV": "Větrná",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "660",
+    "ID_PMDP_GP": "316-1",
+    "NAZEV": "Náves Litice",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "661",
+    "ID_PMDP_GP": "315-1",
+    "NAZEV": "Litice",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "662",
+    "ID_PMDP_GP": "315-2",
+    "NAZEV": "Litice",
+    "TYP": "ZA"
+  },
+  {
+    "OBJEKT": "Zastávka MHD",
+    "ID_ZAST": "12033",
+    "ID_PMDP_GP": "453-1",
+    "NAZEV": "Šlovická",
+    "TYP": "ZA"
+  }
+]

@@ -1,0 +1,326 @@
+[
+  {
+    "routeId": "3046",
+    "lineNumber": "1",
+    "longName": "Slovany - Bolevec",
+    "vehicleType": "tram"
+  },
+  {
+    "routeId": "3169",
+    "lineNumber": "10",
+    "longName": "Tylova - Černice",
+    "vehicleType": "trolleybus"
+  },
+  {
+    "routeId": "3170",
+    "lineNumber": "11",
+    "longName": "Ústřední hřbitov - Malesice - Křimice",
+    "vehicleType": "trolleybus"
+  },
+  {
+    "routeId": "3181",
+    "lineNumber": "11",
+    "longName": "Ústřední hřbitov - Malesice - Křimice",
+    "vehicleType": "trolleybus"
+  },
+  {
+    "routeId": "3171",
+    "lineNumber": "12",
+    "longName": "Nová Hospoda - Božkov - Letkov",
+    "vehicleType": "trolleybus"
+  },
+  {
+    "routeId": "3172",
+    "lineNumber": "13",
+    "longName": "Na Dlouhých - NC Černice",
+    "vehicleType": "trolleybus"
+  },
+  {
+    "routeId": "3173",
+    "lineNumber": "14",
+    "longName": "Pařížská - Sídliště Bory",
+    "vehicleType": "trolleybus"
+  },
+  {
+    "routeId": "3174",
+    "lineNumber": "15",
+    "longName": "Lobzy - Borská pole - Nová Hospoda",
+    "vehicleType": "trolleybus"
+  },
+  {
+    "routeId": "3175",
+    "lineNumber": "16",
+    "longName": "Doubravka - Sídliště Bory",
+    "vehicleType": "trolleybus"
+  },
+  {
+    "routeId": "3176",
+    "lineNumber": "17",
+    "longName": "Doubravka - Nová Hospoda",
+    "vehicleType": "trolleybus"
+  },
+  {
+    "routeId": "3177",
+    "lineNumber": "18",
+    "longName": "CAN Husova - Borská pole",
+    "vehicleType": "trolleybus"
+  },
+  {
+    "routeId": "3178",
+    "lineNumber": "19",
+    "longName": "Karlov - Nová Hospoda",
+    "vehicleType": "trolleybus"
+  },
+  {
+    "routeId": "3047",
+    "lineNumber": "2",
+    "longName": "Světovar - Sady Pětatřicátníků",
+    "vehicleType": "tram"
+  },
+  {
+    "routeId": "3132",
+    "lineNumber": "20",
+    "longName": "Mrakodrap - Bílá Hora - Zruč-Senec",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3133",
+    "lineNumber": "21",
+    "longName": "Bory - Litice",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3179",
+    "lineNumber": "22",
+    "longName": "Koterov - Malvíny",
+    "vehicleType": "trolleybus"
+  },
+  {
+    "routeId": "3183",
+    "lineNumber": "22",
+    "longName": "Koterov - Malvíny",
+    "vehicleType": "trolleybus"
+  },
+  {
+    "routeId": "3134",
+    "lineNumber": "23",
+    "longName": "Bory - Radobyčice - Slovany",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3135",
+    "lineNumber": "24",
+    "longName": "Bory - Zadní Skvrňany - Bolevec",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3136",
+    "lineNumber": "25",
+    "longName": "Bory - Nemocnice Lochotín - Bolevec",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3137",
+    "lineNumber": "26",
+    "longName": "Bory - Valcha - Lhota - Nová Ves",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3138",
+    "lineNumber": "27",
+    "longName": "Mrakodrap - Nemocnice Privamed - Košutka",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3139",
+    "lineNumber": "28",
+    "longName": "CAN - Doubravka - Bukovec",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3140",
+    "lineNumber": "29",
+    "longName": "Doubravka - Borská pole",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3049",
+    "lineNumber": "2A",
+    "longName": "Náměstí Republiky - Skvrňany",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3141",
+    "lineNumber": "30",
+    "longName": "Borská pole - Bory - Košutka",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3142",
+    "lineNumber": "31",
+    "longName": "Slovany - Hradiště",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3143",
+    "lineNumber": "32",
+    "longName": "Škoda VIII. brána - Bory - NC Černice",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3182",
+    "lineNumber": "32",
+    "longName": "Škoda VIII. brána - Bory - NC Černice",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3144",
+    "lineNumber": "33",
+    "longName": "Goethova - Nemocnice Lochotín - Košutka",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3145",
+    "lineNumber": "34",
+    "longName": "Pařížská - Orlík - Třemošná",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3146",
+    "lineNumber": "35",
+    "longName": "Dolní Vlkýš - Malesice - Radčice",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3147",
+    "lineNumber": "36",
+    "longName": "Bory - Sídliště Litice",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3148",
+    "lineNumber": "37",
+    "longName": "Radčice - Macháčkova",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3149",
+    "lineNumber": "38",
+    "longName": "Lobzy - Červený Hrádek",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3150",
+    "lineNumber": "39",
+    "longName": "Tyršův most - Bory - Kalendářní",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3048",
+    "lineNumber": "4",
+    "longName": "Univerzita - Košutka",
+    "vehicleType": "tram"
+  },
+  {
+    "routeId": "3151",
+    "lineNumber": "40",
+    "longName": "Goethova - Lochotín - Košutka",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3152",
+    "lineNumber": "41",
+    "longName": "Vinice - CAN - Křimice",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3153",
+    "lineNumber": "42",
+    "longName": "Bory - Špačková - Lhota",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3154",
+    "lineNumber": "43",
+    "longName": "Zátiší - Zadní Skvrňany",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3155",
+    "lineNumber": "50",
+    "longName": "NC Černice - Starý Plzenec",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3156",
+    "lineNumber": "51",
+    "longName": "Slovany - Koterov - Starý Plzenec",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3157",
+    "lineNumber": "56",
+    "longName": "Vinice - CAN - Město Touškov",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3158",
+    "lineNumber": "58",
+    "longName": "Okounová - Třemošná - Zruč-Senec - Bílá Hora",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3161",
+    "lineNumber": "N1",
+    "longName": "Bolevec - Mrakodrap - Bory - Panasonic",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3159",
+    "lineNumber": "N11",
+    "longName": "Mrakodrap - Bušovice, Sedlecko",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3160",
+    "lineNumber": "N12",
+    "longName": "Mrakodrap - Chotěšov - Stod",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3162",
+    "lineNumber": "N2",
+    "longName": "Zadní Skvrňany - Mrakodrap - Černice",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3163",
+    "lineNumber": "N3",
+    "longName": "Doubravka - Mrakodrap - Košutka",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3164",
+    "lineNumber": "N4",
+    "longName": "Bílá Hora - Mrakodrap - Lhota",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3165",
+    "lineNumber": "N5",
+    "longName": "Radobyčická náves - Mrakodrap - Malesice",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3166",
+    "lineNumber": "N6",
+    "longName": "Červený Hrádek - Mrakodrap - Košutka",
+    "vehicleType": "bus"
+  },
+  {
+    "routeId": "3180",
+    "lineNumber": "N7",
+    "longName": "Mrakodrap - Nová Hospoda",
+    "vehicleType": "trolleybus"
+  }
+]

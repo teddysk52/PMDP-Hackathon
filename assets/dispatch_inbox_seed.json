@@ -1,0 +1,45 @@
+[
+  {
+    "id": "MSG001",
+    "category": "incident",
+    "body": "BLACKOUT ALERT: City-wide power outage confirmed. All drivers switch to crisis timetable. Radio network offline – use store-and-forward messaging.",
+    "createdAt": "2026-02-13T04:30:00.000Z",
+    "state": "inbox",
+    "priority": true,
+    "senderName": "Dispatch Central"
+  },
+  {
+    "id": "MSG002",
+    "category": "delay",
+    "body": "Line 4 tram running ~8 min late due to traffic signal failures at Lochotín intersection.",
+    "createdAt": "2026-02-13T05:15:00.000Z",
+    "tripId": "T003",
+    "stopId": "S09",
+    "stopName": "Lochotín",
+    "state": "inbox",
+    "priority": false,
+    "senderName": "Driver D9012"
+  },
+  {
+    "id": "MSG003",
+    "category": "blocked",
+    "body": "Road blocked at Karlov due to fallen tree. Bus and trolleybus detour via Škoda Transporta.",
+    "createdAt": "2026-02-13T05:45:00.000Z",
+    "stopId": "S14",
+    "stopName": "Karlov",
+    "state": "inbox",
+    "priority": true,
+    "senderName": "Dispatch Central"
+  },
+  {
+    "id": "MSG004",
+    "category": "other",
+    "body": "Crisis coordinator stationed at Hlavní nádraží (Main Station). Report to coordinator when passing through.",
+    "createdAt": "2026-02-13T05:00:00.000Z",
+    "stopId": "S01",
+    "stopName": "Hlavní nádraží (Main Station)",
+    "state": "inbox",
+    "priority": false,
+    "senderName": "Dispatch Central"
+  }
+]
