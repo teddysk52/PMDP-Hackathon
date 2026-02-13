@@ -13,7 +13,7 @@ import '../services/location_service.dart';
 //  Arrival radius = 15m. Auto-advance after 1.5s confirmation.
 // ═══════════════════════════════════════════════════════════════
 
-const double _arrivalRadius = 15.0;
+const double _arrivalRadius = 5.0;
 const Duration _confirmationDelay = Duration(milliseconds: 1500);
 
 class HomeScreen extends ConsumerStatefulWidget {

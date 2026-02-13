@@ -11,8 +11,8 @@
         "departureTime": "2026-02-13T19:15:00",
         "isTerminus": true,
         "transfers": [],
-        "lat": 49.7307399,
-        "lng": 13.4062138
+        "lat": 49.729277,
+        "lng": 13.408736
       },
       {
         "stopId": "S002",
@@ -30,8 +30,8 @@
             "maxWaitMinutes": 2
           }
         ],
-        "lat": 49.7236073,
-        "lng": 13.4097716
+        "lat": 49.729353,
+        "lng": 13.408916
       },
       {
         "stopId": "S003",
@@ -40,8 +40,8 @@
         "departureTime": "2026-02-13T19:17:00",
         "isTerminus": false,
         "transfers": [],
-        "lat": 49.7289821,
-        "lng": 13.4090201
+        "lat": 49.729290,
+        "lng": 13.409138
       },
       {
         "stopId": "S004",
@@ -50,8 +50,8 @@
         "departureTime": null,
         "isTerminus": true,
         "transfers": [],
-        "lat": 49.7236073,
-        "lng": 13.4097716
+        "lat": 49.729313,
+        "lng": 13.409241
       }
     ]
   }

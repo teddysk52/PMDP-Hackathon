@@ -1,6 +1,6 @@
 [
-  {"stopId": "S001", "name": "Suka",    "lat": 49.7307399, "lng": 13.4062138, "code": "SIM/1"},
-  {"stopId": "S002", "name": "Pizdec",  "lat": 49.7236073, "lng": 13.4097716, "code": "SIM/2"},
-  {"stopId": "S003", "name": "Blyat",   "lat": 49.7289821, "lng": 13.4090201, "code": "SIM/3"},
-  {"stopId": "S004", "name": "Ebat",    "lat": 49.7236073, "lng": 13.4097716, "code": "SIM/4"}
+  {"stopId": "S001", "name": "Suka",    "lat": 49.729277, "lng": 13.408736, "code": "SIM/1"},
+  {"stopId": "S002", "name": "Pizdec",  "lat": 49.729353, "lng": 13.408916, "code": "SIM/2"},
+  {"stopId": "S003", "name": "Blyat",   "lat": 49.729290, "lng": 13.409138, "code": "SIM/3"},
+  {"stopId": "S004", "name": "Ebat",    "lat": 49.729313, "lng": 13.409241, "code": "SIM/4"}
 ]
