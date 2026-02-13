@@ -21,7 +21,8 @@ final localAssetProvider = Provider<LocalAssetDataSource>((ref) {
 });
 
 final nfcServiceProvider = Provider<NfcService>((ref) {
-  return SimulatedNfcService();
+  return RealNfcService(); // Use real NFC hardware
+  // return SimulatedNfcService(); // Use for testing without NFC hardware
 });
 
 // ── Repositories ──────────────────────────────────────────
@@ -77,6 +78,12 @@ class CurrentDriverNotifier extends StateNotifier<DriverProfile?> {
 
   Future<bool> simulateLogin() async {
     final driver = await _repo.simulateLogin();
+    state = driver;
+    return driver != null;
+  }
+
+  Future<bool> loginWithId(String driverId) async {
+    final driver = await _repo.simulateLogin(driverId: driverId);
     state = driver;
     return driver != null;
   }

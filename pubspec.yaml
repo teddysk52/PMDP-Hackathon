@@ -22,6 +22,8 @@ dependencies:
   flutter_map: ^8.2.2
   latlong2: ^0.9.1
   geolocator: ^14.0.2
+  nfc_manager: ^4.1.1
+  nfc_manager_ndef: ^1.0.1
 
 dev_dependencies:
   flutter_test:
