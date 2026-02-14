@@ -107,9 +107,11 @@ class EmergencyFab extends ConsumerWidget {
   }
 
   void _sendQuickStatus(WidgetRef ref, String body, MessageCategory cat) {
+    final driver = ref.read(currentDriverProvider);
     ref.read(messagesProvider.notifier).sendMessage(
           category: cat,
           body: body,
+          senderName: driver?.name ?? 'Driver',
         );
   }
 

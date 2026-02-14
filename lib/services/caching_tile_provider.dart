@@ -20,6 +20,9 @@ class CachingTileProvider extends TileProvider {
   static String? _cachePath;
   static bool _initialized = false;
 
+  @override
+  bool get supportsCancelLoading => true;
+
   /// Initialize cache directory. Call once at app startup.
   static Future<void> initialize() async {
     if (_initialized) return;

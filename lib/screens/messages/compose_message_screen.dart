@@ -34,11 +34,13 @@ class _ComposeMessageScreenState extends ConsumerState<ComposeMessageScreen> {
   }
 
   Future<void> _send(String body, MessageCategory cat) async {
+    final driver = ref.read(currentDriverProvider);
     await ref.read(messagesProvider.notifier).sendMessage(
           category: cat,
           body: body,
           stopId: _selectedStopId,
           stopName: _selectedStopName,
+          senderName: driver?.name ?? 'Driver',
         );
     if (mounted) {
       ScaffoldMessenger.of(context).showSnackBar(

@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:geolocator/geolocator.dart';
 import '../providers/providers.dart';
 import '../models/models.dart';
+import '../services/gps_sender_service.dart';
 import '../services/location_service.dart';
 
 // ═══════════════════════════════════════════════════════════════
@@ -67,12 +68,12 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     if (!mounted || _showingConfirmation) return;
     _driverLat = loc.lat;
     _driverLng = loc.lng;
-    _gpsActive = true;
 
     final tripsState = ref.read(tripsProvider);
     final tripIdx = ref.read(activeTripIndexProvider);
     final stopIdx = ref.read(currentStopIndexProvider);
 
+    double? newDist;
     tripsState.whenData((trips) {
       if (trips.isEmpty) return;
       final trip = tripIdx < trips.length ? trips[tripIdx] : trips.first;
@@ -84,9 +85,50 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
       if (sLat == null || sLng == null) return;
 
       // Use Geolocator.distanceBetween for accurate distance
-      final dist = Geolocator.distanceBetween(loc.lat, loc.lng, sLat, sLng);
+      newDist = Geolocator.distanceBetween(loc.lat, loc.lng, sLat, sLng);
+    });
 
-      setState(() => _distToCurrentStop = dist);
+    // Always update GPS active state + distance in one setState
+    setState(() {
+      _gpsActive = true;
+      if (newDist != null) _distToCurrentStop = newDist;
+    });
+
+    if (newDist == null) return;
+    final dist = newDist!;
+
+    // ── Push rich trip context to GPS sender on every tick ──
+    tripsState.whenData((trips) {
+      if (trips.isEmpty) return;
+      final trip = tripIdx < trips.length ? trips[tripIdx] : trips.first;
+      if (stopIdx >= trip.stops.length) return;
+
+      final stop = trip.stops[stopIdx];
+      final nextStop = stopIdx + 1 < trip.stops.length
+          ? trip.stops[stopIdx + 1]
+          : null;
+
+      // Compute delay: (now − scheduled arrival) in minutes
+      int delayMin = 0;
+      if (stop.arrivalTime != null) {
+        delayMin = _now.difference(stop.arrivalTime!).inMinutes;
+      }
+
+      ref.read(gpsSenderServiceProvider).updateTripContext(
+            direction: trip.direction,
+            currentStopName: stop.name,
+            nextStopName: nextStop?.name,
+            currentStopIndex: stopIdx,
+            totalStops: trip.stops.length,
+            delayMinutes: delayMin,
+            scheduledArrival: stop.arrivalFormatted,
+          );
+    });
+
+    tripsState.whenData((trips) {
+      if (trips.isEmpty) return;
+      final trip = tripIdx < trips.length ? trips[tripIdx] : trips.first;
+      if (stopIdx >= trip.stops.length) return;
 
       if (dist <= _arrivalRadius && !_arrivedStops.contains(stopIdx)) {
         _arrivedStops.add(stopIdx);
@@ -136,6 +178,11 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
         setState(() {});
         
         final nextTrip = trips[currentIdx + 1];
+        // Update GPS sender with new vehicle info
+        ref.read(gpsSenderServiceProvider).setActiveVehicle(
+          vehicleId: nextTrip.vehicleId,
+          lineNumber: nextTrip.lineNumber,
+        );
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
             content: Text('Načten spoj ${nextTrip.lineNumber} ${nextTrip.direction}'),
@@ -156,9 +203,13 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     ref.listen<AsyncValue<DriverLocation>>(driverLocationProvider,
         (_, next) {
       next.whenData(_onGpsUpdate);
-      // If GPS error, update status message for UI
+      // If GPS error, mark GPS as inactive and update UI
       next.whenOrNull(error: (err, _) {
-        if (mounted) setState(() {});
+        if (mounted) {
+          setState(() {
+            _gpsActive = false;
+          });
+        }
       });
     });
 
@@ -474,7 +525,7 @@ class _DistanceAndTransfersBlock extends StatelessWidget {
     }
 
     // ── Waiting for GPS ──
-    if (!gpsActive || distMeters == null) {
+    if (!gpsActive) {
       final hasError = gpsError != null;
       return _card(
         borderColor: hasError ? const Color(0xFFEF4444) : const Color(0xFF2A2A2A),
@@ -513,6 +564,38 @@ class _DistanceAndTransfersBlock extends StatelessWidget {
                 ),
               ),
             ],
+          ],
+        ),
+      );
+    }
+
+    // ── GPS active but no distance data (stop missing coordinates) ──
+    if (distMeters == null) {
+      return _card(
+        borderColor: const Color(0xFF059669),
+        child: Column(
+          children: [
+            const Icon(Icons.gps_fixed_rounded,
+                size: 32, color: Color(0xFF10B981)),
+            const SizedBox(height: 8),
+            const Text(
+              'GPS aktivní',
+              style: TextStyle(
+                fontSize: 18,
+                fontWeight: FontWeight.w700,
+                color: Color(0xFF10B981),
+              ),
+            ),
+            const SizedBox(height: 4),
+            Text(
+              'Zastávka: ${stop.name}',
+              textAlign: TextAlign.center,
+              style: const TextStyle(
+                fontSize: 14,
+                fontWeight: FontWeight.w500,
+                color: Color(0xFF9CA3AF),
+              ),
+            ),
           ],
         ),
       );

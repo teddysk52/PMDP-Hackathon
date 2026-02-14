@@ -63,7 +63,7 @@ class LocationService {
     final ok = await init();
     if (!ok) {
       // Emit error so UI can display status message
-      _controller.addError(_statusMessage);
+      _controller.addError(Exception(_statusMessage));
       // Schedule retry
       _scheduleRetry();
       return;
@@ -80,10 +80,17 @@ class LocationService {
           accuracy: LocationAccuracy.high,
           timeLimit: Duration(seconds: 15),
         ),
+      ).timeout(
+        const Duration(seconds: 20),
+        onTimeout: () {
+          throw TimeoutException('GPS timeout - zkontrolujte, zda máte povolenou polohu');
+        },
       );
+      _statusMessage = 'GPS aktivní';
       _emit(pos);
     } catch (e) {
-      _statusMessage = 'Čekám na GPS fix...';
+      _statusMessage = 'Čekám na GPS fix... ($e)';
+      _controller.addError(Exception(_statusMessage));
     }
 
     // Stream updates – low distanceFilter for walking test

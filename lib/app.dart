@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive/hive.dart';
@@ -10,6 +11,7 @@ import 'screens/transfer/transfer_screen.dart';
 import 'screens/map_screen.dart';
 import 'screens/timetable_waiting_screen.dart';
 import 'services/caching_tile_provider.dart';
+import 'services/gps_sender_service.dart';
 import 'services/timetable_sync_service.dart';
 import 'widgets/app_shell.dart';
 
@@ -34,6 +36,7 @@ class _AppNavigatorState extends ConsumerState<_AppNavigator> {
   final TimetableSyncService _syncService = TimetableSyncService();
   bool _isInitialized = false;
   bool _hasTimetable = false;
+  Timer? _messageSyncTimer;
 
   @override
   void initState() {
@@ -77,6 +80,11 @@ class _AppNavigatorState extends ConsumerState<_AppNavigator> {
       _syncService.startPolling();
     }
 
+    // If we already have a timetable, start GPS sender
+    if (hasTimetable) {
+      _startGpsSender();
+    }
+
     // Listen for timetable updates
     _startListeningForTimetable();
 
@@ -112,6 +120,8 @@ class _AppNavigatorState extends ConsumerState<_AppNavigator> {
         });
         // Reload trips from synced timetable
         ref.read(tripsProvider.notifier).load();
+        // Start GPS reporting to server
+        _startGpsSender();
         return false; // Stop checking
       }
 
@@ -119,8 +129,42 @@ class _AppNavigatorState extends ConsumerState<_AppNavigator> {
     });
   }
 
+  void _startGpsSender() {
+    final gpsSender = ref.read(gpsSenderServiceProvider);
+
+    // Read vehicleId & lineNumber from the active trip
+    final tripsState = ref.read(tripsProvider);
+    final tripIdx = ref.read(activeTripIndexProvider);
+    tripsState.whenData((trips) {
+      if (trips.isNotEmpty) {
+        final trip = tripIdx < trips.length ? trips[tripIdx] : trips.first;
+        gpsSender.setActiveVehicle(
+          vehicleId: trip.vehicleId,
+          lineNumber: trip.lineNumber,
+        );
+      }
+    });
+
+    // Pass driver name from the logged-in profile
+    final driver = ref.read(currentDriverProvider);
+    gpsSender.setDriverName(driver?.name);
+
+    gpsSender.start();
+
+    _startMessageSync();
+  }
+
+  void _startMessageSync() {
+    _messageSyncTimer?.cancel();
+    _messageSyncTimer = Timer.periodic(const Duration(seconds: 3), (_) {
+      if (!mounted) return;
+      ref.read(messagesProvider.notifier).simulateSync();
+    });
+  }
+
   @override
   void dispose() {
+    _messageSyncTimer?.cancel();
     _syncService.dispose();
     super.dispose();
   }

@@ -53,6 +53,13 @@ class _TimetableWaitingScreenState extends ConsumerState<TimetableWaitingScreen>
     _serverPortController.text = serverPort.toString();
   }
   
+  void _cancelDiscovery() {
+    setState(() {
+      _isDiscovering = false;
+      _statusMessage = 'Hledání zrušeno';
+    });
+  }
+
   Future<void> _performQuickDiscovery() async {
     if (_isDiscovering) return;
     
@@ -295,6 +302,21 @@ class _TimetableWaitingScreenState extends ConsumerState<TimetableWaitingScreen>
                 style: TextStyle(
                   color: Colors.white54,
                   fontSize: 14,
+                ),
+              ),
+              const SizedBox(height: 48),
+            ],
+
+            // Cancel button when discovering
+            if (_isDiscovering) ...[
+              OutlinedButton.icon(
+                onPressed: _cancelDiscovery,
+                icon: const Icon(Icons.cancel),
+                label: const Text('Zrušit hledání'),
+                style: OutlinedButton.styleFrom(
+                  foregroundColor: Colors.red,
+                  side: const BorderSide(color: Colors.red),
+                  padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
                 ),
               ),
               const SizedBox(height: 48),

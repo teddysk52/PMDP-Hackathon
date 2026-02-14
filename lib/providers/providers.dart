@@ -5,6 +5,7 @@ import '../services/nfc_service.dart';
 import '../services/local_asset_datasource.dart';
 import '../services/local_db_datasource.dart';
 import '../services/location_service.dart';
+import '../services/gps_sender_service.dart';
 import '../repositories/auth_repository.dart';
 import '../repositories/timetable_repository.dart';
 import '../repositories/dispatch_repository.dart';
@@ -195,6 +196,7 @@ class MessagesNotifier
     String? tripId,
     String? stopId,
     String? stopName,
+    String senderName = 'Driver',
   }) async {
     try {
       await _repo.composeMessage(
@@ -203,7 +205,10 @@ class MessagesNotifier
         tripId: tripId,
         stopId: stopId,
         stopName: stopName,
+        senderName: senderName,
       );
+      // Immediately sync with server so the message is sent right away
+      await _repo.syncWithServer();
       await load();
     } catch (e, st) {
       state = AsyncValue.error(e, st);
@@ -212,7 +217,7 @@ class MessagesNotifier
 
   Future<void> simulateSync() async {
     try {
-      await _repo.simulateSync();
+      await _repo.syncWithServer();
       await load();
     } catch (e, st) {
       state = AsyncValue.error(e, st);
@@ -293,6 +298,15 @@ final driverLocationProvider =
   final svc = ref.read(locationServiceProvider);
   svc.startTracking();
   return svc.positionStream;
+});
+
+// ── GPS sender (reports position to server every 5s) ─────
+
+final gpsSenderServiceProvider = Provider<GpsSenderService>((ref) {
+  final locationSvc = ref.read(locationServiceProvider);
+  final svc = GpsSenderService(locationSvc);
+  ref.onDispose(() => svc.dispose());
+  return svc;
 });
 
 // ── Current stop index (driver progress via GPS) ─────────

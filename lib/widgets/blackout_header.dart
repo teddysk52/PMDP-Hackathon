@@ -30,6 +30,8 @@ class BlackoutHeader extends ConsumerWidget {
             onPressed: () async {
               Navigator.of(context).pop();
               await ref.read(currentDriverProvider.notifier).logout();
+              // Clear trips and force re-fetch from server
+              ref.invalidate(tripsProvider);
             },
             style: FilledButton.styleFrom(
               backgroundColor: Colors.red,
