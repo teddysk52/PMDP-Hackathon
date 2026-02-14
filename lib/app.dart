@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:hive/hive.dart';
 import 'providers/providers.dart';
 import 'screens/login_screen.dart';
 import 'screens/home_screen.dart';
@@ -7,6 +8,9 @@ import 'screens/timetable/timetable_screen.dart';
 import 'screens/messages/messages_screen.dart';
 import 'screens/transfer/transfer_screen.dart';
 import 'screens/map_screen.dart';
+import 'screens/timetable_waiting_screen.dart';
+import 'services/caching_tile_provider.dart';
+import 'services/timetable_sync_service.dart';
 import 'widgets/app_shell.dart';
 
 class PmdpApp extends ConsumerWidget {
@@ -27,6 +31,99 @@ class _AppNavigator extends ConsumerStatefulWidget {
 
 class _AppNavigatorState extends ConsumerState<_AppNavigator> {
   int _currentTab = 0;
+  final TimetableSyncService _syncService = TimetableSyncService();
+  bool _isInitialized = false;
+  bool _hasTimetable = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _initializeSync();
+  }
+
+  Future<void> _initializeSync() async {
+    await _syncService.initialize();
+    
+    // Auto-configure driver ID from logged-in driver
+    final driver = ref.read(currentDriverProvider);
+    if (driver != null) {
+      final currentDriverId = _syncService.getDriverId();
+      // Update driver ID if not set or different
+      if (currentDriverId != driver.id) {
+        final serverIp = _syncService.getServerIp();
+        final serverPort = _syncService.getServerPort();
+        if (serverIp != null && serverIp.isNotEmpty) {
+          await _syncService.setServerConnection(
+            serverIp: serverIp,
+            serverPort: serverPort,
+            driverId: driver.id,
+          );
+        }
+      }
+    }
+    
+    // Check if we have a timetable
+    final tripsBox = Hive.box('trips_box');
+    final trips = tripsBox.get('timetable_jobs');
+    final hasTimetable = trips != null && trips is List && trips.isNotEmpty;
+
+    setState(() {
+      _hasTimetable = hasTimetable;
+      _isInitialized = true;
+    });
+
+    // If no timetable and configured, start polling
+    if (!hasTimetable && _syncService.isConfigured()) {
+      _syncService.startPolling();
+    }
+
+    // Listen for timetable updates
+    _startListeningForTimetable();
+
+    // Pre-cache map tiles for Plzeň in background
+    _preCacheMapTiles();
+  }
+
+  Future<void> _preCacheMapTiles() async {
+    try {
+      final count = await CachingTileProvider.getCachedTileCount();
+      if (count < 50) {
+        // Not enough tiles cached, download Plzeň area
+        await CachingTileProvider.preCachePlzen();
+      }
+    } catch (_) {
+      // Silently fail – tiles will be cached on-demand
+    }
+  }
+
+  void _startListeningForTimetable() {
+    // Check every second if timetable appeared (polling happens in background)
+    Future.doWhile(() async {
+      await Future.delayed(const Duration(seconds: 1));
+      if (!mounted) return false;
+      
+      final tripsBox = Hive.box('trips_box');
+      final trips = tripsBox.get('timetable_jobs');
+      final hasTimetable = trips != null && trips is List && trips.isNotEmpty;
+
+      if (hasTimetable && !_hasTimetable) {
+        setState(() {
+          _hasTimetable = true;
+        });
+        // Reload trips from synced timetable
+        ref.read(tripsProvider.notifier).load();
+        return false; // Stop checking
+      }
+
+      return !_hasTimetable && mounted;
+    });
+  }
+
+  @override
+  void dispose() {
+    _syncService.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -34,6 +131,11 @@ class _AppNavigatorState extends ConsumerState<_AppNavigator> {
 
     if (driver == null) {
       return const LoginScreen();
+    }
+
+    // Show waiting screen if no timetable
+    if (!_hasTimetable && _isInitialized) {
+      return TimetableWaitingScreen(syncService: _syncService);
     }
 
     return AppShell(

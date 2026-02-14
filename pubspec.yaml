@@ -1,7 +1,7 @@
 name: pmdp_app
 description: PMDP Driver Crisis Companion – offline-first MHD driver app for digital blackout scenarios.
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.0.0+8
 
 environment:
   sdk: '>=3.2.0 <4.0.0'
@@ -24,6 +24,8 @@ dependencies:
   geolocator: ^14.0.2
   nfc_manager: ^4.1.1
   nfc_manager_ndef: ^1.0.1
+  http: ^1.2.2
+  path_provider: ^2.1.2
 
 dev_dependencies:
   flutter_test:

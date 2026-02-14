@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 import 'app.dart';
+import 'services/caching_tile_provider.dart';
 import 'theme.dart';
 
 void main() async {
@@ -15,6 +16,9 @@ void main() async {
   await Hive.openBox('messages_box');
   await Hive.openBox('announcements_box');
   await Hive.openBox('settings_box');
+
+  // Initialize tile cache for offline maps
+  await CachingTileProvider.initialize();
 
   // Force portrait orientation (driver use-case)
   await SystemChrome.setPreferredOrientations([

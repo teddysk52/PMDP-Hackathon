@@ -123,6 +123,30 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     setState(() {});
   }
 
+  void _loadNextTrip() {
+    final tripsState = ref.read(tripsProvider);
+    final currentIdx = ref.read(activeTripIndexProvider);
+    tripsState.whenData((trips) {
+      if (currentIdx < trips.length - 1) {
+        ref.read(activeTripIndexProvider.notifier).state = currentIdx + 1;
+        _arrivedStops.clear();
+        _tripFinished = false;
+        _distToCurrentStop = null;
+        ref.read(currentStopIndexProvider.notifier).state = 0;
+        setState(() {});
+        
+        final nextTrip = trips[currentIdx + 1];
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text('Načten spoj ${nextTrip.lineNumber} ${nextTrip.direction}'),
+            backgroundColor: const Color(0xFF059669),
+            duration: const Duration(seconds: 2),
+          ),
+        );
+      }
+    });
+  }
+
   @override
   Widget build(BuildContext context) {
     final tripsAsync = ref.watch(tripsProvider);
@@ -132,7 +156,15 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     ref.listen<AsyncValue<DriverLocation>>(driverLocationProvider,
         (_, next) {
       next.whenData(_onGpsUpdate);
+      // If GPS error, update status message for UI
+      next.whenOrNull(error: (err, _) {
+        if (mounted) setState(() {});
+      });
     });
+
+    // Get GPS error message if any
+    final gpsState = ref.watch(driverLocationProvider);
+    final gpsError = gpsState.whenOrNull<String>(error: (err, _) => err.toString());
 
     return Scaffold(
       backgroundColor: const Color(0xFF0A0A0A),
@@ -150,8 +182,8 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
               physics: const BouncingScrollPhysics(),
               padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
               children: [
-                // BLOCK 1: Nasledujici odjezd
-                _NextDepartureBlock(
+                // BLOCK 1: Route Info (line number, destination, time, delay)
+                _RouteInfoBlock(
                   trip: trip,
                   stop: stop,
                   now: _now,
@@ -159,36 +191,24 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                 ),
                 const SizedBox(height: 12),
 
-                // GPS live distance — large, prominent
-                _GpsLiveDistance(
+                // BLOCK 2: Distance to next stop + transfers waiting
+                _DistanceAndTransfersBlock(
                   stop: stop,
                   distMeters: _distToCurrentStop,
                   gpsActive: _gpsActive,
+                  gpsError: gpsError,
                   arrived: _arrivedStops.contains(stopIdx),
                   showingConfirmation: _showingConfirmation,
                   tripFinished: _tripFinished,
+                  onRetryGps: () {
+                    final svc = ref.read(locationServiceProvider);
+                    svc.stop();
+                    svc.startTracking();
+                  },
                 ),
                 const SizedBox(height: 12),
 
-                // BLOCK 2: Na zastavce + prestupy
-                _CurrentStopBlock(
-                  stop: stop,
-                  arrived: _arrivedStops.contains(stopIdx),
-                  tripFinished: _tripFinished,
-                ),
-                const SizedBox(height: 12),
-
-                // BLOCK 3: Posledni zastavka
-                if (prevStop != null && !_tripFinished)
-                  _LastStopBlock(
-                    stop: prevStop,
-                    now: _now,
-                    transferCount: prevStop.transfers.length,
-                  ),
-                if (prevStop != null && !_tripFinished)
-                  const SizedBox(height: 12),
-
-                // Route timeline
+                // BLOCK 3: Upcoming stops timeline
                 _RouteTimeline(
                   trip: trip,
                   currentIdx: stopIdx,
@@ -198,12 +218,18 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
 
                 if (_tripFinished) ...[
                   const SizedBox(height: 16),
-                  _FinishedCard(onReset: _resetTrip),
+                  _NextTripCard(
+                    trips: trips,
+                    currentTripIdx: tripIdx,
+                    now: _now,
+                    onLoadNext: _loadNextTrip,
+                    onReset: _resetTrip,
+                  ),
                 ],
 
                 const SizedBox(height: 16),
 
-                // Quick Actions
+                // Quick Actions with icons
                 _QuickActions(
                   onDelay: () => _sendQuick('Zpoždění nahlášeno.'),
                   onBlock: () => _sendQuick('Blokace trasy nahlášena.'),
@@ -262,16 +288,16 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
 }
 
 // ═══════════════════════════════════════════════════════════════
-//  BLOCK 1: Nasledujici odjezd
+//  BLOCK 1: Route Info — line number, destination, time, delay
 // ═══════════════════════════════════════════════════════════════
 
-class _NextDepartureBlock extends StatelessWidget {
+class _RouteInfoBlock extends StatelessWidget {
   final Trip trip;
   final TripStop stop;
   final DateTime now;
   final bool tripFinished;
 
-  const _NextDepartureBlock({
+  const _RouteInfoBlock({
     required this.trip,
     required this.stop,
     required this.now,
@@ -298,84 +324,89 @@ class _NextDepartureBlock extends StatelessWidget {
       );
     }
 
+    // Calculate delay/ahead
     final depTime = stop.departureTime ?? stop.arrivalTime;
-    String countdown = '';
-    bool isLate = false;
+    String delayText = '';
+    bool isAhead = false; // ahead = nadjeti (early) = červené
+    bool isDelayed = false;
 
     if (depTime != null) {
       final diff = depTime.difference(now);
       if (diff.isNegative) {
-        isLate = true;
+        // We're past departure time = delayed (zpoždění)
+        isDelayed = true;
         final a = diff.abs();
-        countdown =
-            '+${a.inMinutes}:${(a.inSeconds % 60).toString().padLeft(2, '0')}';
-      } else if (diff.inMinutes < 60) {
-        countdown =
-            '${diff.inMinutes}:${(diff.inSeconds % 60).toString().padLeft(2, '0')}';
-      } else {
-        countdown = stop.departureFormatted;
+        delayText = '+${a.inMinutes}:${(a.inSeconds % 60).toString().padLeft(2, '0')}';
+      } else if (diff.inSeconds > 0) {
+        // We're ahead of schedule (nadjeti)
+        isAhead = true;
+        delayText = '-${diff.inMinutes}:${(diff.inSeconds % 60).toString().padLeft(2, '0')}';
       }
     }
 
-    final accent = isLate ? const Color(0xFFEF4444) : const Color(0xFF3B82F6);
+    final timeString = '${now.hour.toString().padLeft(2, '0')}:${now.minute.toString().padLeft(2, '0')}:${now.second.toString().padLeft(2, '0')}';
 
     return _card(
-      borderColor: accent,
+      borderColor: const Color(0xFF3B82F6),
       child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text('Následující odjezd',
-              style: TextStyle(
-                  fontSize: 13,
-                  fontWeight: FontWeight.w600,
-                  color: accent.withValues(alpha: 0.7),
-                  letterSpacing: 0.5)),
-          const SizedBox(height: 10),
+          // Top row: Route info & current time
           Row(
-            crossAxisAlignment: CrossAxisAlignment.end,
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                        'Odjezd linky ${trip.lineNumber} za',
-                        style: const TextStyle(
-                            fontSize: 15,
-                            fontWeight: FontWeight.w500,
-                            color: Color(0xFFD1D5DB))),
-                    const SizedBox(height: 2),
-                    Text(countdown,
-                        style: TextStyle(
-                            fontSize: 44,
-                            fontWeight: FontWeight.w800,
-                            color: accent,
-                            height: 1.05,
-                            fontFeatures: const [
-                              FontFeature.tabularFigures()
-                            ])),
-                  ],
-                ),
-              ),
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.end,
+              // Left: Route number -> destination
+              Row(
                 children: [
-                  Text('Čas: ${stop.departureFormatted}',
+                  Text(trip.lineNumber,
                       style: const TextStyle(
-                          fontSize: 16,
-                          fontWeight: FontWeight.w600,
-                          color: Color(0xFFD1D5DB),
-                          fontFeatures: [FontFeature.tabularFigures()])),
+                          fontSize: 32,
+                          fontWeight: FontWeight.w900,
+                          color: Color(0xFF3B82F6))),
+                  const SizedBox(width: 8),
+                  const Icon(Icons.arrow_forward, size: 24, color: Color(0xFF6B7280)),
+                  const SizedBox(width: 8),
+                  Text(trip.endStop,
+                      style: const TextStyle(
+                          fontSize: 20,
+                          fontWeight: FontWeight.w700,
+                          color: Color(0xFFE5E7EB))),
                 ],
               ),
+              // Right: Current time
+              Text(timeString,
+                  style: const TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.w700,
+                      color: Color(0xFFE5E7EB),
+                      fontFeatures: [FontFeature.tabularFigures()])),
             ],
           ),
-          const SizedBox(height: 8),
-          Text('Směr: ${trip.endStop}',
-              style: const TextStyle(
-                  fontSize: 14,
-                  fontWeight: FontWeight.w500,
-                  color: Color(0xFF9CA3AF))),
+          
+          if (delayText.isNotEmpty) ...[
+            const SizedBox(height: 12),
+            // Center: Delay/ahead indicator
+            Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Text(
+                  isAhead ? 'Nadjeti: ' : 'Zpoždění: ',
+                  style: const TextStyle(
+                      fontSize: 14,
+                      fontWeight: FontWeight.w600,
+                      color: Color(0xFF9CA3AF)),
+                ),
+                Text(
+                  delayText,
+                  style: TextStyle(
+                      fontSize: 28,
+                      fontWeight: FontWeight.w900,
+                      color: isAhead ? const Color(0xFFEF4444) : const Color(0xFFE5E7EB),
+                      fontFeatures: const [FontFeature.tabularFigures()]),
+                ),
+              ],
+            ),
+          ],
         ],
       ),
     );
@@ -383,89 +414,33 @@ class _NextDepartureBlock extends StatelessWidget {
 }
 
 // ═══════════════════════════════════════════════════════════════
-//  GPS LIVE DISTANCE — large, prominent walking-test block
+//  BLOCK 2: Distance to next stop + transfers waiting
 // ═══════════════════════════════════════════════════════════════
 
-class _GpsLiveDistance extends StatelessWidget {
+class _DistanceAndTransfersBlock extends StatelessWidget {
   final TripStop stop;
   final double? distMeters;
   final bool gpsActive;
+  final String? gpsError;
   final bool arrived;
   final bool showingConfirmation;
   final bool tripFinished;
+  final VoidCallback? onRetryGps;
 
-  const _GpsLiveDistance({
+  const _DistanceAndTransfersBlock({
     required this.stop,
     this.distMeters,
     required this.gpsActive,
+    this.gpsError,
     required this.arrived,
     required this.showingConfirmation,
     required this.tripFinished,
+    this.onRetryGps,
   });
 
   @override
   Widget build(BuildContext context) {
-    // ── Trip finished ──
-    if (tripFinished) {
-      return _card(
-        borderColor: const Color(0xFF059669),
-        child: Column(
-          children: [
-            const Icon(Icons.flag_rounded, size: 36, color: Color(0xFF10B981)),
-            const SizedBox(height: 8),
-            const Text(
-              'Konečná zastávka dosažena',
-              style: TextStyle(
-                fontSize: 20,
-                fontWeight: FontWeight.w800,
-                color: Color(0xFF10B981),
-              ),
-            ),
-            const SizedBox(height: 4),
-            Text(
-              stop.name,
-              style: const TextStyle(
-                fontSize: 14,
-                color: Color(0xFF6B7280),
-              ),
-            ),
-          ],
-        ),
-      );
-    }
-
-    // ── Waiting for GPS ──
-    if (!gpsActive || distMeters == null) {
-      return _card(
-        borderColor: const Color(0xFF2A2A2A),
-        child: Column(
-          children: [
-            SizedBox(
-              width: 28,
-              height: 28,
-              child: CircularProgressIndicator(
-                strokeWidth: 3,
-                color: Colors.white.withValues(alpha: 0.15),
-              ),
-            ),
-            const SizedBox(height: 12),
-            const Text(
-              'Čekám na GPS signál...',
-              style: TextStyle(
-                fontSize: 16,
-                fontWeight: FontWeight.w600,
-                color: Color(0xFF6B7280),
-              ),
-            ),
-            const SizedBox(height: 4),
-            const Text(
-              'Povolte přístup k poloze v prohlížeči',
-              style: TextStyle(fontSize: 12, color: Color(0xFF4B5563)),
-            ),
-          ],
-        ),
-      );
-    }
+    if (tripFinished) return const SizedBox.shrink();
 
     // ── Showing "Příjezd potvrzen" confirmation ──
     if (showingConfirmation) {
@@ -498,263 +473,142 @@ class _GpsLiveDistance extends StatelessWidget {
       );
     }
 
-    // ── Active tracking — show live distance ──
+    // ── Waiting for GPS ──
+    if (!gpsActive || distMeters == null) {
+      final hasError = gpsError != null;
+      return _card(
+        borderColor: hasError ? const Color(0xFFEF4444) : const Color(0xFF2A2A2A),
+        child: Column(
+          children: [
+            if (!hasError)
+              SizedBox(
+                width: 28,
+                height: 28,
+                child: CircularProgressIndicator(
+                  strokeWidth: 3,
+                  color: Colors.white.withValues(alpha: 0.15),
+                ),
+              )
+            else
+              const Icon(Icons.gps_off_rounded,
+                  size: 32, color: Color(0xFFEF4444)),
+            const SizedBox(height: 12),
+            Text(
+              gpsError ?? 'Hledám GPS signál...',
+              textAlign: TextAlign.center,
+              style: TextStyle(
+                fontSize: 16,
+                fontWeight: FontWeight.w600,
+                color: hasError ? const Color(0xFFEF4444) : const Color(0xFF6B7280),
+              ),
+            ),
+            if (hasError && onRetryGps != null) ...[
+              const SizedBox(height: 12),
+              TextButton.icon(
+                onPressed: onRetryGps,
+                icon: const Icon(Icons.refresh, size: 18),
+                label: const Text('Zkusit znovu'),
+                style: TextButton.styleFrom(
+                  foregroundColor: const Color(0xFF3B82F6),
+                ),
+              ),
+            ],
+          ],
+        ),
+      );
+    }
+
+    // ── Active tracking — show distance and transfers ──
     final dist = distMeters!;
+    final distText = '${dist.round()} m';
     final isClose = dist <= _arrivalRadius;
-    final isNear = dist <= 50;
-
-    final color = isClose
-        ? const Color(0xFF10B981)
-        : isNear
-            ? const Color(0xFFF59E0B)
-            : const Color(0xFF3B82F6);
-
-    final distText = dist < 1000
-        ? '${dist.round()} m'
-        : '${(dist / 1000).toStringAsFixed(1)} km';
-
-    final statusText = isClose
-        ? 'Jste na zastávce'
-        : isNear
-            ? 'Přibližujete se...'
-            : 'Směr: ${stop.name}';
+    final color = isClose ? const Color(0xFF10B981) : const Color(0xFF3B82F6);
 
     return _card(
       borderColor: color,
       child: Column(
-        children: [
-          // Target stop name
-          Text(
-            'Aktuální zastávka: ${stop.name}',
-            style: const TextStyle(
-              fontSize: 14,
-              fontWeight: FontWeight.w600,
-              color: Color(0xFF9CA3AF),
-            ),
-          ),
-          const SizedBox(height: 8),
-
-          // Big distance number
-          Row(
-            mainAxisAlignment: MainAxisAlignment.center,
-            crossAxisAlignment: CrossAxisAlignment.baseline,
-            textBaseline: TextBaseline.alphabetic,
-            children: [
-              Icon(
-                isClose
-                    ? Icons.check_rounded
-                    : Icons.navigation_rounded,
-                size: 28,
-                color: color,
-              ),
-              const SizedBox(width: 12),
-              Text(
-                distText,
-                style: TextStyle(
-                  fontSize: 56,
-                  fontWeight: FontWeight.w900,
-                  color: color,
-                  height: 1.0,
-                  fontFeatures: const [FontFeature.tabularFigures()],
-                ),
-              ),
-            ],
-          ),
-          const SizedBox(height: 8),
-
-          // Status text
-          Text(
-            statusText,
-            style: TextStyle(
-              fontSize: 16,
-              fontWeight: FontWeight.w700,
-              color: color.withValues(alpha: 0.8),
-            ),
-          ),
-
-          // Accuracy hint
-          const SizedBox(height: 4),
-          Text(
-            'Přesnost GPS: ±3 m • Poloměr příjezdu: ${_arrivalRadius.round()} m',
-            style: const TextStyle(fontSize: 11, color: Color(0xFF4B5563)),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-// ═══════════════════════════════════════════════════════════════
-//  BLOCK 2: Na zastavce + Status prestupu
-// ═══════════════════════════════════════════════════════════════
-
-class _CurrentStopBlock extends StatelessWidget {
-  final TripStop stop;
-  final bool arrived;
-  final bool tripFinished;
-
-  const _CurrentStopBlock({
-    required this.stop,
-    required this.arrived,
-    required this.tripFinished,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    if (tripFinished) return const SizedBox.shrink();
-
-    final borderColor =
-        arrived ? const Color(0xFF059669) : const Color(0xFF2A2A2A);
-
-    return _card(
-      borderColor: borderColor,
-      child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
+          // Distance to next stop
           Row(
             children: [
-              if (arrived)
-                Container(
-                  width: 10,
-                  height: 10,
-                  margin: const EdgeInsets.only(right: 8),
-                  decoration: const BoxDecoration(
-                    shape: BoxShape.circle,
-                    color: Color(0xFF10B981),
-                  ),
-                ),
-              Text('Na zastávce: ${stop.name}',
+              const Text('Příští zastávka: ',
                   style: TextStyle(
-                      fontSize: 16,
-                      fontWeight: FontWeight.w700,
-                      color: arrived
-                          ? const Color(0xFF10B981)
-                          : const Color(0xFFE5E7EB))),
+                      fontSize: 14,
+                      fontWeight: FontWeight.w600,
+                      color: Color(0xFF9CA3AF))),
+              Text(distText,
+                  style: TextStyle(
+                      fontSize: 32,
+                      fontWeight: FontWeight.w900,
+                      color: color,
+                      fontFeatures: const [FontFeature.tabularFigures()])),
             ],
           ),
-          const SizedBox(height: 10),
-          const Text('Status přestupů:',
-              style: TextStyle(
-                  fontSize: 12,
-                  fontWeight: FontWeight.w500,
-                  color: Color(0xFF6B7280))),
           const SizedBox(height: 4),
-          if (stop.transfers.isEmpty)
-            const Text('Žádný přípoj',
-                style: TextStyle(
-                    fontSize: 14, color: Color(0xFF9CA3AF)))
-          else
-            ...stop.transfers.map((t) => Padding(
-                  padding: const EdgeInsets.only(bottom: 4),
-                  child: Row(
-                    children: [
-                      Container(
-                        padding: const EdgeInsets.symmetric(
-                            horizontal: 6, vertical: 2),
-                        decoration: BoxDecoration(
-                            color: const Color(0xFFF59E0B)
-                                .withValues(alpha: 0.12),
-                            borderRadius: BorderRadius.circular(4)),
-                        child: Text('Linka ${t.lineNumber}',
-                            style: const TextStyle(
-                                fontSize: 12,
-                                fontWeight: FontWeight.w700,
-                                color: Color(0xFFF59E0B))),
-                      ),
-                      const SizedBox(width: 8),
-                      Text(
-                          'do ${t.waitUntilFormatted}',
-                          style: const TextStyle(
-                              fontSize: 13, color: Color(0xFFD1D5DB))),
-                      if (t.maxWaitMinutes > 0) ...[
-                        const SizedBox(width: 6),
-                        Text('(čekat ${t.maxWaitMinutes} min)',
-                            style: const TextStyle(
-                                fontSize: 12,
-                                fontWeight: FontWeight.w600,
-                                color: Color(0xFFEF4444))),
-                      ],
-                    ],
-                  ),
-                )),
-        ],
-      ),
-    );
-  }
-}
-
-// ═══════════════════════════════════════════════════════════════
-//  BLOCK 3: Posledni zastavka
-// ═══════════════════════════════════════════════════════════════
-
-class _LastStopBlock extends StatelessWidget {
-  final TripStop stop;
-  final DateTime now;
-  final int transferCount;
-
-  const _LastStopBlock({
-    required this.stop,
-    required this.now,
-    required this.transferCount,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    String delay = '';
-    if (stop.departureTime != null) {
-      final diff = now.difference(stop.departureTime!);
-      if (diff.isNegative) {
-        final a = diff.abs();
-        delay = '-${a.inMinutes}:${(a.inSeconds % 60).toString().padLeft(2, '0')}';
-      } else {
-        delay = '+${diff.inMinutes}:${(diff.inSeconds % 60).toString().padLeft(2, '0')}';
-      }
-    }
-
-    return _card(
-      borderColor: const Color(0xFF2A2A2A),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          const Text('Poslední zastávka',
-              style: TextStyle(
-                  fontSize: 12,
-                  fontWeight: FontWeight.w600,
-                  color: Color(0xFF6B7280),
-                  letterSpacing: 0.5)),
-          const SizedBox(height: 6),
           Text(stop.name,
               style: const TextStyle(
-                  fontSize: 18,
-                  fontWeight: FontWeight.w700,
-                  color: Color(0xFFE5E7EB))),
-          const SizedBox(height: 6),
-          Row(
-            children: [
-              if (stop.departureFormatted.isNotEmpty)
-                Text('Odjezd: ${stop.departureFormatted}',
-                    style: const TextStyle(
-                        fontSize: 13,
-                        color: Color(0xFF9CA3AF),
-                        fontFeatures: [FontFeature.tabularFigures()])),
-              if (delay.isNotEmpty) ...[
-                const SizedBox(width: 12),
-                Text('Zpoždění: $delay',
-                    style: TextStyle(
-                        fontSize: 13,
-                        fontWeight: FontWeight.w600,
-                        color: delay.startsWith('+')
-                            ? const Color(0xFFEF4444)
-                            : const Color(0xFF10B981),
-                        fontFeatures: const [FontFeature.tabularFigures()])),
-              ],
-            ],
-          ),
-          if (transferCount > 0) ...[
-            const SizedBox(height: 4),
-            Text('$transferCount p\u0159\u00edpoj${transferCount == 1 ? '' : transferCount < 5 ? 'e' : '\u016f'}',
-                style: const TextStyle(
-                    fontSize: 12, color: Color(0xFFF59E0B))),
+                  fontSize: 14,
+                  fontWeight: FontWeight.w600,
+                  color: Color(0xFFD1D5DB))),
+
+          // Transfers - show in GREEN when present
+          if (stop.transfers.isNotEmpty) ...[
+            const SizedBox(height: 12),
+            Container(
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(
+                color: const Color(0xFF059669).withValues(alpha: 0.1),
+                borderRadius: BorderRadius.circular(8),
+                border: Border.all(
+                    color: const Color(0xFF10B981).withValues(alpha: 0.3)),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      const Icon(Icons.transfer_within_a_station,
+                          size: 20, color: Color(0xFF10B981)),
+                      const SizedBox(width: 8),
+                      Text(
+                        'Čeká se ${stop.transfers.length} přestup${stop.transfers.length == 1 ? '' : stop.transfers.length < 5 ? 'y' : 'ů'}',
+                        style: const TextStyle(
+                            fontSize: 14,
+                            fontWeight: FontWeight.w700,
+                            color: Color(0xFF10B981)),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 8),
+                  ...stop.transfers.map((t) => Padding(
+                        padding: const EdgeInsets.only(bottom: 4),
+                        child: Row(
+                          children: [
+                            Container(
+                              padding: const EdgeInsets.symmetric(
+                                  horizontal: 8, vertical: 4),
+                              decoration: BoxDecoration(
+                                  color: const Color(0xFF10B981),
+                                  borderRadius: BorderRadius.circular(6)),
+                              child: Text('Linka ${t.lineNumber}',
+                                  style: const TextStyle(
+                                      fontSize: 13,
+                                      fontWeight: FontWeight.w700,
+                                      color: Color(0xFF0A0A0A))),
+                            ),
+                            const SizedBox(width: 8),
+                            Text('do ${t.waitUntilFormatted}',
+                                style: const TextStyle(
+                                    fontSize: 13,
+                                    color: Color(0xFF10B981),
+                                    fontWeight: FontWeight.w600)),
+                          ],
+                        ),
+                      )),
+                ],
+              ),
+            ),
           ],
         ],
       ),
@@ -763,7 +617,7 @@ class _LastStopBlock extends StatelessWidget {
 }
 
 // ═══════════════════════════════════════════════════════════════
-//  QUICK ACTIONS — rectangular buttons, no FAB
+//  QUICK ACTIONS — rectangular buttons with icons
 // ═══════════════════════════════════════════════════════════════
 
 class _QuickActions extends StatelessWidget {
@@ -795,11 +649,15 @@ class _QuickActions extends StatelessWidget {
           children: [
             Expanded(
                 child: _ActionBtn(
-                    label: 'Nahlásit zpoždění', onTap: onDelay)),
+                    icon: Icons.schedule,
+                    label: 'Nahlásit zpoždění',
+                    onTap: onDelay)),
             const SizedBox(width: 8),
             Expanded(
-                child:
-                    _ActionBtn(label: 'Blokace trasy', onTap: onBlock)),
+                child: _ActionBtn(
+                    icon: Icons.block,
+                    label: 'Blokace trasy',
+                    onTap: onBlock)),
           ],
         ),
         const SizedBox(height: 8),
@@ -807,10 +665,15 @@ class _QuickActions extends StatelessWidget {
           children: [
             Expanded(
                 child: _ActionBtn(
-                    label: 'Kontakt dispečink', onTap: onDispatch)),
+                    icon: Icons.headset_mic,
+                    label: 'Kontakt dispečink',
+                    onTap: onDispatch)),
             const SizedBox(width: 8),
             Expanded(
-                child: _ActionBtn(label: 'Zobrazit mapu', onTap: onMap)),
+                child: _ActionBtn(
+                    icon: Icons.map,
+                    label: 'Zobrazit mapu',
+                    onTap: onMap)),
           ],
         ),
       ],
@@ -819,9 +682,10 @@ class _QuickActions extends StatelessWidget {
 }
 
 class _ActionBtn extends StatelessWidget {
+  final IconData icon;
   final String label;
   final VoidCallback onTap;
-  const _ActionBtn({required this.label, required this.onTap});
+  const _ActionBtn({required this.icon, required this.label, required this.onTap});
 
   @override
   Widget build(BuildContext context) {
@@ -835,19 +699,26 @@ class _ActionBtn extends StatelessWidget {
           border: Border.all(color: const Color(0xFF2A2A2A)),
         ),
         alignment: Alignment.center,
-        child: Text(label,
-            textAlign: TextAlign.center,
-            style: const TextStyle(
-                fontSize: 14,
-                fontWeight: FontWeight.w600,
-                color: Color(0xFFD1D5DB))),
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Icon(icon, size: 18, color: const Color(0xFF3B82F6)),
+            const SizedBox(width: 8),
+            Text(label,
+                textAlign: TextAlign.center,
+                style: const TextStyle(
+                    fontSize: 13,
+                    fontWeight: FontWeight.w600,
+                    color: Color(0xFFD1D5DB))),
+          ],
+        ),
       ),
     );
   }
 }
 
 // ═══════════════════════════════════════════════════════════════
-//  ROUTE TIMELINE
+//  ROUTE TIMELINE — Only upcoming stops (not passed)
 // ═══════════════════════════════════════════════════════════════
 
 class _RouteTimeline extends StatelessWidget {
@@ -868,6 +739,13 @@ class _RouteTimeline extends StatelessWidget {
     final stops = trip.stops;
     if (stops.isEmpty) return const SizedBox.shrink();
 
+    // Filter to only show upcoming stops (from current onwards)
+    final upcomingStops = tripFinished 
+        ? <TripStop>[]
+        : stops.sublist(currentIdx);
+    
+    if (upcomingStops.isEmpty && !tripFinished) return const SizedBox.shrink();
+
     return _card(
       borderColor: const Color(0xFF1A1A1A),
       child: Column(
@@ -875,16 +753,13 @@ class _RouteTimeline extends StatelessWidget {
         children: [
           Row(
             children: [
-              const Text('Trasa',
+              const Text('Nadcházející zastávky',
                   style: TextStyle(
                       fontSize: 13,
                       fontWeight: FontWeight.w600,
                       color: Color(0xFF6B7280))),
               const Spacer(),
-              Text(
-                  tripFinished
-                      ? '${stops.length}/${stops.length}'
-                      : '${currentIdx + 1}/${stops.length}',
+              Text('${upcomingStops.length} zastávek',
                   style: const TextStyle(
                       fontSize: 12,
                       fontWeight: FontWeight.w600,
@@ -893,12 +768,11 @@ class _RouteTimeline extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 12),
-          ...List.generate(stops.length, (i) {
-            final s = stops[i];
-            final passed =
-                tripFinished || arrivedStops.contains(i) || i < currentIdx;
-            final current = !tripFinished && i == currentIdx;
-            final isLast = i == stops.length - 1;
+          ...upcomingStops.asMap().entries.map((entry) {
+            final localIdx = entry.key;
+            final s = entry.value;
+            final isCurrent = localIdx == 0; // First in upcoming list is current
+            final isLast = localIdx == upcomingStops.length - 1;
 
             return Row(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -908,21 +782,17 @@ class _RouteTimeline extends StatelessWidget {
                   child: Column(
                     children: [
                       Container(
-                        width: current ? 12 : 8,
-                        height: current ? 12 : 8,
+                        width: isCurrent ? 12 : 8,
+                        height: isCurrent ? 12 : 8,
                         decoration: BoxDecoration(
                           shape: BoxShape.circle,
-                          color: current
+                          color: isCurrent
                               ? const Color(0xFF3B82F6)
-                              : passed
-                                  ? const Color(0xFF059669)
-                                  : Colors.transparent,
+                              : Colors.transparent,
                           border: Border.all(
-                              color: current
+                              color: isCurrent
                                   ? const Color(0xFF3B82F6)
-                                  : passed
-                                      ? const Color(0xFF059669)
-                                      : const Color(0xFF374151),
+                                  : const Color(0xFF374151),
                               width: 2),
                         ),
                       ),
@@ -930,11 +800,8 @@ class _RouteTimeline extends StatelessWidget {
                         Container(
                             width: 2,
                             height: 22,
-                            color: passed
-                                ? const Color(0xFF059669)
-                                    .withValues(alpha: 0.4)
-                                : const Color(0xFF374151)
-                                    .withValues(alpha: 0.3)),
+                            color: const Color(0xFF374151)
+                                .withValues(alpha: 0.3)),
                     ],
                   ),
                 ),
@@ -947,15 +814,13 @@ class _RouteTimeline extends StatelessWidget {
                         Expanded(
                             child: Text(s.name,
                                 style: TextStyle(
-                                    fontSize: current ? 14 : 13,
-                                    fontWeight: current
+                                    fontSize: isCurrent ? 14 : 13,
+                                    fontWeight: isCurrent
                                         ? FontWeight.w700
                                         : FontWeight.w500,
-                                    color: passed
-                                        ? const Color(0xFF059669)
-                                        : current
-                                            ? const Color(0xFFF3F4F6)
-                                            : const Color(0xFF9CA3AF)))),
+                                    color: isCurrent
+                                        ? const Color(0xFFF3F4F6)
+                                        : const Color(0xFF9CA3AF)))),
                         Text(
                             s.departureFormatted.isNotEmpty
                                 ? s.departureFormatted
@@ -963,12 +828,9 @@ class _RouteTimeline extends StatelessWidget {
                             style: TextStyle(
                                 fontSize: 12,
                                 fontWeight: FontWeight.w600,
-                                color: passed
-                                    ? const Color(0xFF059669)
-                                        .withValues(alpha: 0.7)
-                                    : current
-                                        ? const Color(0xFF3B82F6)
-                                        : const Color(0xFF6B7280),
+                                color: isCurrent
+                                    ? const Color(0xFF3B82F6)
+                                    : const Color(0xFF6B7280),
                                 fontFeatures: const [
                                   FontFeature.tabularFigures()
                                 ])),
@@ -978,14 +840,14 @@ class _RouteTimeline extends StatelessWidget {
                             padding: const EdgeInsets.symmetric(
                                 horizontal: 4, vertical: 1),
                             decoration: BoxDecoration(
-                                color: const Color(0xFFF59E0B)
-                                    .withValues(alpha: 0.1),
+                                color: const Color(0xFF10B981)
+                                    .withValues(alpha: 0.15),
                                 borderRadius: BorderRadius.circular(3)),
                             child: Text('${s.transfers.length}',
                                 style: const TextStyle(
                                     fontSize: 10,
                                     fontWeight: FontWeight.w700,
-                                    color: Color(0xFFF59E0B))),
+                                    color: Color(0xFF10B981))),
                           ),
                         ],
                       ],
@@ -1002,37 +864,251 @@ class _RouteTimeline extends StatelessWidget {
 }
 
 // ═══════════════════════════════════════════════════════════════
-//  TRIP FINISHED
+//  NEXT TRIP CARD — countdown to next trip departure
 // ═══════════════════════════════════════════════════════════════
 
-class _FinishedCard extends StatelessWidget {
+class _NextTripCard extends StatelessWidget {
+  final List<Trip> trips;
+  final int currentTripIdx;
+  final DateTime now;
+  final VoidCallback onLoadNext;
   final VoidCallback onReset;
-  const _FinishedCard({required this.onReset});
+
+  const _NextTripCard({
+    required this.trips,
+    required this.currentTripIdx,
+    required this.now,
+    required this.onLoadNext,
+    required this.onReset,
+  });
 
   @override
   Widget build(BuildContext context) {
-    return GestureDetector(
-      onTap: onReset,
-      child: Container(
-        padding: const EdgeInsets.symmetric(vertical: 14),
-        decoration: BoxDecoration(
-          color: Colors.white.withValues(alpha: 0.04),
-          borderRadius: BorderRadius.circular(10),
-          border: Border.all(color: Colors.white.withValues(alpha: 0.08)),
-        ),
-        child: const Row(
-          mainAxisAlignment: MainAxisAlignment.center,
+    final hasNext = currentTripIdx < trips.length - 1;
+    
+    if (!hasNext) {
+      // No more trips — all done for today
+      return _card(
+        borderColor: const Color(0xFF059669),
+        child: Column(
           children: [
-            Icon(Icons.replay_rounded,
-                size: 16, color: Color(0xFF6B7280)),
-            SizedBox(width: 8),
-            Text('Začít znovu',
+            const Icon(Icons.emoji_events_rounded, size: 40, color: Color(0xFFFBBF24)),
+            const SizedBox(height: 8),
+            const Text('Všechny spoje dokončeny!',
                 style: TextStyle(
+                    fontSize: 18,
+                    fontWeight: FontWeight.w700,
+                    color: Color(0xFF10B981))),
+            const SizedBox(height: 4),
+            Text('${trips.length} z ${trips.length} spojů',
+                style: const TextStyle(
                     fontSize: 14,
-                    fontWeight: FontWeight.w600,
                     color: Color(0xFF6B7280))),
+            const SizedBox(height: 16),
+            GestureDetector(
+              onTap: onReset,
+              child: Container(
+                padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 20),
+                decoration: BoxDecoration(
+                  color: Colors.white.withValues(alpha: 0.04),
+                  borderRadius: BorderRadius.circular(8),
+                  border: Border.all(color: Colors.white.withValues(alpha: 0.08)),
+                ),
+                child: const Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Icon(Icons.replay_rounded, size: 16, color: Color(0xFF6B7280)),
+                    SizedBox(width: 8),
+                    Text('Jet znovu od začátku',
+                        style: TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: Color(0xFF6B7280))),
+                  ],
+                ),
+              ),
+            ),
           ],
         ),
+      );
+    }
+
+    // Next trip info
+    final nextTrip = trips[currentTripIdx + 1];
+    final nextDeparture = nextTrip.stops.isNotEmpty ? nextTrip.stops.first.departureTime : null;
+    
+    // Countdown
+    String countdownText = '';
+    bool isOverdue = false;
+    if (nextDeparture != null) {
+      final diff = nextDeparture.difference(now);
+      if (diff.isNegative) {
+        isOverdue = true;
+        final a = diff.abs();
+        countdownText = '-${a.inMinutes}:${(a.inSeconds % 60).toString().padLeft(2, '0')}';
+      } else {
+        final mins = diff.inMinutes;
+        final secs = diff.inSeconds % 60;
+        countdownText = '$mins:${secs.toString().padLeft(2, '0')}';
+      }
+    }
+
+    String vehicleIcon;
+    switch (nextTrip.vehicleType) {
+      case 'tram':
+        vehicleIcon = '🚋';
+        break;
+      case 'trolleybus':
+        vehicleIcon = '🚎';
+        break;
+      default:
+        vehicleIcon = '🚌';
+    }
+
+    return _card(
+      borderColor: const Color(0xFF3B82F6),
+      child: Column(
+        children: [
+          // Header
+          const Row(
+            children: [
+              Icon(Icons.skip_next_rounded, size: 20, color: Color(0xFF3B82F6)),
+              SizedBox(width: 8),
+              Text('Další spoj',
+                  style: TextStyle(
+                      fontSize: 14,
+                      fontWeight: FontWeight.w700,
+                      color: Color(0xFF3B82F6))),
+            ],
+          ),
+          const SizedBox(height: 12),
+          
+          // Next trip info
+          Row(
+            children: [
+              // Line badge
+              Container(
+                width: 44,
+                height: 44,
+                decoration: BoxDecoration(
+                  color: const Color(0xFF1E293B),
+                  borderRadius: BorderRadius.circular(10),
+                ),
+                alignment: Alignment.center,
+                child: Text(
+                  nextTrip.lineNumber,
+                  style: const TextStyle(
+                    color: Colors.white,
+                    fontWeight: FontWeight.w800,
+                    fontSize: 20,
+                  ),
+                ),
+              ),
+              const SizedBox(width: 12),
+              // Info
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        Text(vehicleIcon, style: const TextStyle(fontSize: 14)),
+                        const SizedBox(width: 4),
+                        Expanded(
+                          child: Text(
+                            '${nextTrip.startStop} → ${nextTrip.endStop}',
+                            style: const TextStyle(
+                              fontWeight: FontWeight.w600,
+                              fontSize: 14,
+                              color: Color(0xFFE5E7EB),
+                            ),
+                            overflow: TextOverflow.ellipsis,
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      'Odjezd: ${nextTrip.startTime}  •  ${nextTrip.stops.length} zastávek',
+                      style: const TextStyle(fontSize: 12, color: Color(0xFF6B7280)),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+          
+          // Countdown
+          if (countdownText.isNotEmpty) ...[
+            const SizedBox(height: 12),
+            Container(
+              padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 16),
+              decoration: BoxDecoration(
+                color: isOverdue
+                    ? const Color(0xFFEF4444).withValues(alpha: 0.1)
+                    : const Color(0xFF3B82F6).withValues(alpha: 0.1),
+                borderRadius: BorderRadius.circular(8),
+                border: Border.all(
+                  color: isOverdue
+                      ? const Color(0xFFEF4444).withValues(alpha: 0.3)
+                      : const Color(0xFF3B82F6).withValues(alpha: 0.3),
+                ),
+              ),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Icon(
+                    isOverdue ? Icons.warning_rounded : Icons.timer_outlined,
+                    size: 20,
+                    color: isOverdue ? const Color(0xFFEF4444) : const Color(0xFF3B82F6),
+                  ),
+                  const SizedBox(width: 8),
+                  Text(
+                    isOverdue ? 'Zpoždění: ' : 'Do odjezdu: ',
+                    style: TextStyle(
+                      fontSize: 14,
+                      fontWeight: FontWeight.w600,
+                      color: isOverdue ? const Color(0xFFEF4444) : const Color(0xFF9CA3AF),
+                    ),
+                  ),
+                  Text(
+                    countdownText,
+                    style: TextStyle(
+                      fontSize: 24,
+                      fontWeight: FontWeight.w900,
+                      color: isOverdue ? const Color(0xFFEF4444) : const Color(0xFF3B82F6),
+                      fontFeatures: const [FontFeature.tabularFigures()],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ],
+          
+          const SizedBox(height: 12),
+          
+          // Load next trip button
+          GestureDetector(
+            onTap: onLoadNext,
+            child: Container(
+              width: double.infinity,
+              padding: const EdgeInsets.symmetric(vertical: 14),
+              decoration: BoxDecoration(
+                color: const Color(0xFF3B82F6),
+                borderRadius: BorderRadius.circular(10),
+              ),
+              child: const Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Icon(Icons.play_arrow_rounded, size: 22, color: Colors.white),
+                  SizedBox(width: 8),
+                  Text('Načíst další spoj',
+                      style: TextStyle(
+                          fontSize: 16,
+                          fontWeight: FontWeight.w700,
+                          color: Colors.white)),
+                ],
+              ),
+            ),
+          ),
+        ],
       ),
     );
   }

@@ -4,10 +4,11 @@ import 'package:flutter_map/flutter_map.dart';
 import 'package:latlong2/latlong.dart';
 import '../models/models.dart';
 import '../providers/providers.dart';
+import '../services/caching_tile_provider.dart';
 import '../services/location_service.dart';
 import '../theme.dart';
 
-/// Map screen - dark OSM, driver position, active route.
+/// Map screen - dark CartoDB, driver position, active route, OFFLINE tile cache.
 class MapScreen extends ConsumerStatefulWidget {
   const MapScreen({super.key});
 
@@ -18,6 +19,8 @@ class MapScreen extends ConsumerStatefulWidget {
 class _MapScreenState extends ConsumerState<MapScreen> {
   final MapController _mapController = MapController();
   static const _plzenCenter = LatLng(49.7475, 13.3776);
+  bool _downloading = false;
+  String? _downloadStatus;
 
   @override
   Widget build(BuildContext context) {
@@ -40,8 +43,18 @@ class _MapScreenState extends ConsumerState<MapScreen> {
         title: const Text('Mapa'),
         backgroundColor: const Color(0xFF111111),
         elevation: 0,
-        actions: [
+        actions: [          // Download offline tiles button
           IconButton(
+            icon: _downloading
+                ? const SizedBox(
+                    width: 18,
+                    height: 18,
+                    child: CircularProgressIndicator(
+                        strokeWidth: 2, color: Colors.white))
+                : const Icon(Icons.download_rounded, size: 20),
+            onPressed: _downloading ? null : _downloadOfflineTiles,
+            tooltip: 'Stáhnout offline mapu',
+          ),          IconButton(
             icon: const Icon(Icons.my_location_rounded, size: 20),
             onPressed: () {
               final loc = ref.read(locationServiceProvider).lastKnown;
@@ -58,12 +71,76 @@ class _MapScreenState extends ConsumerState<MapScreen> {
           ),
         ],
       ),
-      body: stopsAsync.when(
-        data: (stops) => _buildMap(stops, locationAsync, activeTrip, stopIdx),
-        loading: () => const Center(child: CircularProgressIndicator()),
-        error: (e, _) => Center(child: Text('Chyba: $e')),
+      body: Stack(
+        children: [
+          stopsAsync.when(
+            data: (stops) =>
+                _buildMap(stops, locationAsync, activeTrip, stopIdx),
+            loading: () => const Center(child: CircularProgressIndicator()),
+            error: (e, _) => Center(child: Text('Chyba: $e')),
+          ),
+          if (_downloadStatus != null)
+            Positioned(
+              bottom: 16,
+              left: 16,
+              right: 16,
+              child: Container(
+                padding:
+                    const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+                decoration: BoxDecoration(
+                  color: const Color(0xFF1E1E1E),
+                  borderRadius: BorderRadius.circular(8),
+                  border:
+                      Border.all(color: const Color(0xFF3B82F6), width: 1),
+                ),
+                child: Text(
+                  _downloadStatus!,
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(
+                      color: Color(0xFFE5E7EB), fontSize: 13),
+                ),
+              ),
+            ),
+        ],
       ),
     );
+  }
+
+  Future<void> _downloadOfflineTiles() async {
+    setState(() {
+      _downloading = true;
+      _downloadStatus = 'Stahuji mapové dlaždice Plzně...';
+    });
+
+    try {
+      await CachingTileProvider.preCachePlzen(
+        onProgress: (done, total) {
+          if (mounted) {
+            setState(() {
+              _downloadStatus = 'Staženo $done / $total dlaždic';
+            });
+          }
+        },
+      );
+
+      final size = await CachingTileProvider.getCacheSizeText();
+      if (mounted) {
+        setState(() {
+          _downloadStatus = 'Offline mapa stažena ($size)';
+          _downloading = false;
+        });
+        Future.delayed(const Duration(seconds: 3), () {
+          if (mounted) setState(() => _downloadStatus = null);
+        });
+      }
+    } catch (e) {
+      if (mounted) {
+        setState(() {
+          _downloadStatus = 'Chyba stahování: $e';
+          _downloading = false;
+        });
+      }
+    }
   }
 
   Widget _buildMap(
@@ -135,6 +212,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
           subdomains: const ['a', 'b', 'c', 'd'],
           retinaMode: true,
           userAgentPackageName: 'cz.pmdp.crisis',
+          tileProvider: CachingTileProvider(),
         ),
         if (routePoints.length > 1)
           PolylineLayer(

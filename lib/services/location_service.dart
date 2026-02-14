@@ -2,57 +2,122 @@ import 'dart:async';
 import 'dart:math';
 import 'package:geolocator/geolocator.dart';
 
-/// GPS location service for browser (Web Geolocation API via geolocator).
+/// GPS location service with robust error handling and retry.
 class LocationService {
   StreamSubscription<Position>? _subscription;
   final _controller = StreamController<DriverLocation>.broadcast();
+  Timer? _retryTimer;
+  int _retryCount = 0;
+  static const int _maxRetries = 10;
+  String _statusMessage = 'Inicializace GPS...';
+  bool _isTracking = false;
 
   Stream<DriverLocation> get positionStream => _controller.stream;
 
   DriverLocation? _lastKnown;
   DriverLocation? get lastKnown => _lastKnown;
+  String get statusMessage => _statusMessage;
+  bool get isTracking => _isTracking;
 
   Future<bool> init() async {
     try {
-      final permission = await Geolocator.checkPermission();
+      // 1. Check if location services are enabled
+      final serviceEnabled = await Geolocator.isLocationServiceEnabled();
+      if (!serviceEnabled) {
+        _statusMessage = 'GPS vypnuto — zapněte Polohu v nastavení';
+        // Try opening location settings
+        await Geolocator.openLocationSettings();
+        // Re-check after user returns
+        await Future.delayed(const Duration(seconds: 2));
+        final nowEnabled = await Geolocator.isLocationServiceEnabled();
+        if (!nowEnabled) return false;
+      }
+
+      // 2. Check and request permissions
+      var permission = await Geolocator.checkPermission();
       if (permission == LocationPermission.denied) {
-        final result = await Geolocator.requestPermission();
-        if (result == LocationPermission.denied ||
-            result == LocationPermission.deniedForever) {
+        _statusMessage = 'Povolte přístup k poloze...';
+        permission = await Geolocator.requestPermission();
+        if (permission == LocationPermission.denied) {
+          _statusMessage = 'Přístup k GPS zamítnut';
           return false;
         }
       }
-      if (permission == LocationPermission.deniedForever) return false;
+      if (permission == LocationPermission.deniedForever) {
+        _statusMessage = 'GPS trvale zamítnuto — povolte v nastavení';
+        await Geolocator.openAppSettings();
+        return false;
+      }
+
+      _statusMessage = 'GPS povoleno, hledám polohu...';
       return true;
-    } catch (_) {
+    } catch (e) {
+      _statusMessage = 'Chyba GPS: $e';
       return false;
     }
   }
 
   Future<void> startTracking() async {
+    if (_isTracking) return;
+    
     final ok = await init();
-    if (!ok) return;
+    if (!ok) {
+      // Emit error so UI can display status message
+      _controller.addError(_statusMessage);
+      // Schedule retry
+      _scheduleRetry();
+      return;
+    }
 
-    // Get initial position
+    _isTracking = true;
+    _retryCount = 0;
+
+    // Get initial position with timeout
     try {
+      _statusMessage = 'Získávám aktuální polohu...';
       final pos = await Geolocator.getCurrentPosition(
         locationSettings: const LocationSettings(
           accuracy: LocationAccuracy.high,
+          timeLimit: Duration(seconds: 15),
         ),
       );
       _emit(pos);
-    } catch (_) {}
+    } catch (e) {
+      _statusMessage = 'Čekám na GPS fix...';
+    }
 
     // Stream updates – low distanceFilter for walking test
+    _subscription?.cancel();
     _subscription = Geolocator.getPositionStream(
       locationSettings: const LocationSettings(
         accuracy: LocationAccuracy.bestForNavigation,
         distanceFilter: 3, // meters – walking test needs frequent updates
       ),
     ).listen(
-      _emit,
-      onError: (_) {},
+      (pos) {
+        _isTracking = true;
+        _emit(pos);
+      },
+      onError: (e) {
+        _statusMessage = 'GPS chyba: $e';
+        _isTracking = false;
+        _scheduleRetry();
+      },
     );
+  }
+
+  void _scheduleRetry() {
+    if (_retryCount >= _maxRetries) {
+      _statusMessage = 'GPS nedostupné po $_maxRetries pokusech';
+      return;
+    }
+    _retryCount++;
+    final delay = Duration(seconds: _retryCount * 3); // backoff
+    _statusMessage = 'Opakuji za ${delay.inSeconds}s (pokus $_retryCount/$_maxRetries)...';
+    _retryTimer?.cancel();
+    _retryTimer = Timer(delay, () {
+      startTracking();
+    });
   }
 
   void _emit(Position pos) {
@@ -69,6 +134,8 @@ class LocationService {
   void stop() {
     _subscription?.cancel();
     _subscription = null;
+    _retryTimer?.cancel();
+    _isTracking = false;
   }
 
   void dispose() {

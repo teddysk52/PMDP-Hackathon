@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:hive/hive.dart';
 import '../models/models.dart';
 import '../services/nfc_service.dart';
 import '../services/local_asset_datasource.dart';
@@ -96,6 +97,16 @@ class CurrentDriverNotifier extends StateNotifier<DriverProfile?> {
 
   Future<void> logout() async {
     await _repo.logout();
+    // Clear timetable data when logging out
+    try {
+      final tripsBox = Hive.box('trips_box');
+      await tripsBox.clear();
+      final settingsBox = Hive.box('settings_box');
+      await settingsBox.delete('server_ip');
+      await settingsBox.delete('driver_id');
+    } catch (e) {
+      // Ignore errors
+    }
     state = null;
   }
 }
